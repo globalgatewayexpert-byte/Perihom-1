@@ -1,9 +1,9 @@
 # Perihom — Luxury Spices Storefront
 
-A responsive, single-file storefront prototype built for **Perihom** (Indicflow Solutions LLP, Faridabad, Haryana).
+A responsive, single-file storefront built for **Perihom** (Indicflow Solutions LLP, Faridabad, Haryana), with a warm botanical palette and an editorial, origin-led presentation.
 
 ## Features Included
-- **4 Live Switchable Themes**: Heritage Obsidian, Royal Saffron Ivory, Malabar Botanical, and Terracotta Bazaar (persisted in `localStorage`) with one-click **Copy Chosen Theme CSS**.
+- **Perihom Botanical Identity**: A consistent warm ivory, terracotta, and leaf-green palette with responsive editorial storytelling.
 - **Bespoke Inline SVG Artwork**: Brand crest monogram, rotating brass mandala five-katori hero graphic, 3D-shaded stand-up pouches with live weight updates (`100g` / `200g` / `500g`), Discovery Trio, Royal 5-Spice Collector Box, interactive **India Spice Origin Map**, kitchen pairing bowls, and Dry Fruits Reserve apothecary jars.
 - **Interactive E-Commerce Demo**: Category filters, Quick View modals with flavor-profile meters, Recipe Pairing modal with one-click multi-spice add, persistent slide-over bag drawer, ₹499 free shipping progress bar, `PERIFIRST` (10% off) coupon support, FAQ accordion, and demo checkout confirmation.
 
