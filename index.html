@@ -1501,6 +1501,119 @@
       filter: drop-shadow(0 26px 35px rgba(0, 0, 0, 0.25));
     }
 
+    .hero-farm-carousel {
+      display: block;
+      position: relative;
+      min-height: 500px;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      border-radius: 48% 48% 10px 10px / 38% 38% 10px 10px;
+      background: var(--bg-soft);
+    }
+
+    .hero-farm-carousel > svg {
+      display: none;
+    }
+
+    .farm-slide {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+      opacity: 0;
+      transition: opacity 0.8s ease;
+      pointer-events: none;
+    }
+
+    .farm-slide.active {
+      opacity: 1;
+    }
+
+    .farm-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .farm-slide::after {
+      content: "";
+      position: absolute;
+      inset: 35% 0 0;
+      background: linear-gradient(transparent, rgba(20, 25, 16, 0.78));
+    }
+
+    .farm-caption {
+      position: absolute;
+      z-index: 2;
+      right: 30px;
+      bottom: 76px;
+      left: 30px;
+      display: grid;
+      gap: 0.35rem;
+      color: #fffdf7;
+    }
+
+    .farm-caption span {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .farm-caption strong {
+      max-width: 13ch;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(1.6rem, 3vw, 2.45rem);
+      line-height: 1;
+    }
+
+    .farm-carousel-controls {
+      position: absolute;
+      z-index: 5;
+      right: 26px;
+      bottom: 22px;
+      left: 26px;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .farm-carousel-controls button {
+      min-width: 34px;
+      min-height: 34px;
+      border: 1px solid rgba(255, 253, 247, 0.7);
+      border-radius: 999px;
+      color: #fffdf7;
+      font-size: 0.7rem;
+      font-weight: 700;
+      background: rgba(25, 29, 21, 0.28);
+      backdrop-filter: blur(6px);
+    }
+
+    .farm-carousel-controls .farm-dot {
+      width: 10px;
+      min-width: 10px;
+      min-height: 10px;
+      height: 10px;
+      padding: 0;
+      border: 0;
+      background: rgba(255, 253, 247, 0.55);
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+
+    .farm-carousel-controls .farm-dot.active {
+      width: 26px;
+      border-radius: 8px;
+      background: #fffdf7;
+    }
+
+    .farm-carousel-controls .farm-pause {
+      margin-left: auto;
+      padding: 0 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
     .hero-metrics {
       gap: 0;
       padding-top: 1.4rem;
@@ -1688,6 +1801,17 @@
         margin-inline: auto;
       }
 
+      .hero-farm-carousel {
+        min-height: 410px;
+        aspect-ratio: auto;
+        border-radius: 48% 48% 8px 8px / 30% 30% 8px 8px;
+      }
+
+      .farm-caption {
+        right: 22px;
+        left: 22px;
+      }
+
       .hero-metrics > div {
         padding-inline: 0.55rem;
       }
@@ -1843,7 +1967,34 @@
           </div>
         </div>
 
-        <div class="hero-art-wrap" aria-hidden="true">
+        <div class="hero-art-wrap hero-farm-carousel" id="farmCarousel" role="region" aria-label="Rotating spice farm gallery">
+          <figure class="farm-slide active" aria-hidden="false">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Cultivated fields and green hills in a spice-growing landscape" fetchpriority="high" />
+            <figcaption class="farm-caption">
+              <span>Field notes · 01</span>
+              <strong>Where flavour begins</strong>
+            </figcaption>
+          </figure>
+          <figure class="farm-slide" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Rows of crops growing across a working farm" />
+            <figcaption class="farm-caption">
+              <span>Field notes · 02</span>
+              <strong>Grown with the seasons</strong>
+            </figcaption>
+          </figure>
+          <figure class="farm-slide" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Lush green farmland surrounded by rolling hills" />
+            <figcaption class="farm-caption">
+              <span>Field notes · 03</span>
+              <strong>Rooted in the land</strong>
+            </figcaption>
+          </figure>
+          <div class="farm-carousel-controls" aria-label="Farm gallery controls">
+            <button type="button" class="farm-dot active" data-farm-slide="0" aria-label="Show farm image 1" aria-current="true"></button>
+            <button type="button" class="farm-dot" data-farm-slide="1" aria-label="Show farm image 2" aria-current="false"></button>
+            <button type="button" class="farm-dot" data-farm-slide="2" aria-label="Show farm image 3" aria-current="false"></button>
+            <button type="button" class="farm-pause" id="farmPauseBtn" aria-label="Pause farm image rotation" aria-pressed="false">Pause</button>
+          </div>
           <svg viewBox="0 0 520 520" width="100%" style="max-width:480px;">
             <defs>
               <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
@@ -2694,6 +2845,61 @@
     function saveCart() {
       localStorage.setItem("perihom_cart", JSON.stringify(cart));
     }
+
+    const farmCarousel = document.getElementById("farmCarousel");
+    const farmSlides = [...farmCarousel.querySelectorAll(".farm-slide")];
+    const farmDots = [...farmCarousel.querySelectorAll("[data-farm-slide]")];
+    const farmPauseBtn = document.getElementById("farmPauseBtn");
+    const farmMotionReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let activeFarmSlide = 0;
+    let farmTimer = null;
+    let farmUserPaused = false;
+
+    function showFarmSlide(index) {
+      activeFarmSlide = (index + farmSlides.length) % farmSlides.length;
+      farmSlides.forEach((slide, i) => {
+        const isActive = i === activeFarmSlide;
+        slide.classList.toggle("active", isActive);
+        slide.setAttribute("aria-hidden", String(!isActive));
+        farmDots[i].classList.toggle("active", isActive);
+        farmDots[i].setAttribute("aria-current", String(isActive));
+      });
+    }
+
+    function stopFarmRotation() {
+      window.clearInterval(farmTimer);
+      farmTimer = null;
+    }
+
+    function startFarmRotation() {
+      stopFarmRotation();
+      if (!farmMotionReduced && !farmUserPaused) {
+        farmTimer = window.setInterval(() => showFarmSlide(activeFarmSlide + 1), 5500);
+      }
+    }
+
+    farmDots.forEach(dot => {
+      dot.addEventListener("click", () => {
+        showFarmSlide(Number(dot.dataset.farmSlide));
+        startFarmRotation();
+      });
+    });
+
+    farmPauseBtn.addEventListener("click", () => {
+      farmUserPaused = !farmUserPaused;
+      farmPauseBtn.textContent = farmUserPaused ? "Play" : "Pause";
+      farmPauseBtn.setAttribute("aria-pressed", String(farmUserPaused));
+      farmPauseBtn.setAttribute("aria-label", farmUserPaused ? "Resume farm image rotation" : "Pause farm image rotation");
+      startFarmRotation();
+    });
+
+    farmCarousel.addEventListener("mouseenter", stopFarmRotation);
+    farmCarousel.addEventListener("mouseleave", startFarmRotation);
+    farmCarousel.addEventListener("focusin", stopFarmRotation);
+    farmCarousel.addEventListener("focusout", event => {
+      if (!farmCarousel.contains(event.relatedTarget)) startFarmRotation();
+    });
+    startFarmRotation();
 
     /* ================================================================
        RENDER CATALOG
