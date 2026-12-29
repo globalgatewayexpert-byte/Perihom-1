@@ -14,7 +14,7 @@ Open `index.html` and edit the configuration objects inside `<script>`:
 
 ## Uploading to GitHub
 ### Option A: Browser Upload (No Terminal)
-1. Create a new repository on GitHub (for example `perihome-storefront`).
+1. Create a new repository on GitHub (for example `perihom-storefront`).
 2. Click **Add file → Upload files**.
 3. Drag `index.html`, `README.md`, and `.gitignore` into the uploader and click **Commit changes**.
 
@@ -22,9 +22,9 @@ Open `index.html` and edit the configuration objects inside `<script>`:
 ```bash
 git init
 git add index.html README.md .gitignore
-git commit -m "Initial Perihome luxury storefront"
+git commit -m "Initial Perihom luxury storefront"
 git branch -M main
-git remote add origin https://github.com/<your-username>/perihome-storefront.git
+git remote add origin https://github.com/<your-username>/perihom-storefront.git
 git push -u origin main
 ```
 
@@ -32,7 +32,7 @@ git push -u origin main
 1. Open your repository on GitHub and go to **Settings → Pages**.
 2. Under **Build and deployment → Source**, choose **Deploy from a branch**.
 3. Select branch `main` and folder `/ (root)`, then click **Save**.
-4. Your static preview URL will appear at `https://<your-username>.github.io/perihome-storefront/`.
+4. Your static preview URL will appear at `https://<your-username>.github.io/perihom-storefront/`.
 
 > **Note:** GitHub Pages is intended for static previews and showcases rather than live online businesses or e-commerce transactions. For real payments, UPI/COD, inventory, and orders, use a commerce platform such as Shopify.
 
