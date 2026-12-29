@@ -1575,6 +1575,251 @@
       opacity: 1;
     }
 
+    /* Premium brand polish */
+    ::selection {
+      background: var(--primary);
+      color: var(--primary-ink);
+    }
+
+    .announcement {
+      padding: 0.62rem 1rem;
+      font-size: 0.7rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .site-header {
+      box-shadow: 0 10px 32px rgba(0, 0, 0, 0.08);
+    }
+
+    .header-inner {
+      height: 82px;
+    }
+
+    .brand-wordmark span:first-child {
+      letter-spacing: 0.12em;
+    }
+
+    .nav-links {
+      gap: clamp(1rem, 2vw, 1.8rem);
+      font-size: 0.8rem;
+      letter-spacing: 0.035em;
+    }
+
+    .hero {
+      min-height: 650px;
+      padding: clamp(4.5rem, 8vw, 7rem) 0 5.5rem;
+      background:
+        radial-gradient(ellipse at 82% 45%, var(--glow), transparent 42%),
+        linear-gradient(115deg, transparent 48%, rgba(255, 255, 255, 0.012) 48.1%, transparent 48.3%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero::after {
+      width: 760px;
+      height: 760px;
+      top: -190px;
+      right: -210px;
+      opacity: 0.72;
+    }
+
+    .hero-grid {
+      grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+      gap: clamp(2rem, 5vw, 5rem);
+    }
+
+    .hero-pill {
+      border-radius: 4px;
+      padding: 0.48rem 0.8rem;
+      letter-spacing: 0.17em;
+      background: transparent;
+    }
+
+    .hero h1 {
+      max-width: 11ch;
+      font-size: clamp(3.35rem, 6.1vw, 5.8rem);
+      line-height: 0.98;
+      letter-spacing: -0.035em;
+    }
+
+    .hero-lead {
+      max-width: 490px;
+      font-size: clamp(1rem, 1.2vw, 1.12rem);
+      line-height: 1.8;
+    }
+
+    .hero-ctas {
+      gap: 0.75rem;
+    }
+
+    .hero .btn {
+      min-height: 52px;
+      border-radius: 4px;
+      padding-inline: 1.5rem;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+    }
+
+    .hero-art-wrap {
+      min-height: 540px;
+      border: 1px solid var(--border);
+      border-radius: 48% 48% 43% 43%;
+      background:
+        radial-gradient(ellipse at 50% 46%, var(--bg-soft), transparent 68%),
+        linear-gradient(145deg, rgba(255, 255, 255, 0.025), transparent 55%);
+    }
+
+    .hero-art-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid var(--border);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    .hero-art-wrap > svg {
+      position: relative;
+      z-index: 1;
+      width: min(100%, 480px);
+      filter: drop-shadow(0 26px 35px rgba(0, 0, 0, 0.25));
+    }
+
+    .hero-metrics {
+      gap: 0;
+      padding-top: 1.4rem;
+    }
+
+    .hero-metrics > div {
+      padding-inline: 1rem;
+      border-left: 1px solid var(--border);
+    }
+
+    .hero-metrics > div:first-child {
+      padding-left: 0;
+      border-left: 0;
+    }
+
+    .hero-metrics strong {
+      font-size: 1.42rem;
+      white-space: nowrap;
+    }
+
+    .hero-metrics span {
+      display: block;
+      margin-top: 0.32rem;
+      font-size: 0.68rem;
+      line-height: 1.5;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .marquee-wrap {
+      background: var(--bg);
+      padding: 1rem 0;
+    }
+
+    .marquee-track span {
+      font-size: 0.66rem;
+      letter-spacing: 0.23em;
+    }
+
+    .section-head {
+      margin-bottom: 3.75rem;
+    }
+
+    .section-head h2 {
+      letter-spacing: -0.025em;
+    }
+
+    .product-card {
+      border-radius: 8px;
+    }
+
+    .product-visual {
+      min-height: 280px;
+    }
+
+    .product-body {
+      padding: 1.5rem;
+    }
+
+    .product-body h3 {
+      letter-spacing: -0.02em;
+    }
+
+    @media (max-width: 1024px) {
+      .hero {
+        min-height: 0;
+      }
+
+      .hero-art-wrap {
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .announcement {
+        padding-inline: 0.7rem;
+        font-size: 0.58rem;
+        line-height: 1.6;
+      }
+
+      .header-inner {
+        height: 70px;
+      }
+
+      .hero {
+        padding: 3.75rem 0 3rem;
+      }
+
+      .hero-grid {
+        gap: 2rem;
+      }
+
+      .hero h1 {
+        max-width: 10ch;
+        font-size: clamp(3rem, 13vw, 4.4rem);
+      }
+
+      .hero-art-wrap {
+        width: min(100%, 430px);
+        margin-inline: auto;
+      }
+
+      .hero-metrics > div {
+        padding-inline: 0.55rem;
+      }
+
+      .hero-metrics strong {
+        font-size: clamp(1.05rem, 4.5vw, 1.4rem);
+      }
+
+      .hero-metrics span {
+        font-size: 0.58rem;
+      }
+
+      .section-head {
+        margin-bottom: 2.5rem;
+      }
+
+      .product-visual {
+        min-height: 250px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
     /* Responsive */
     @media (max-width: 1024px) {
       .hero-grid,
@@ -1599,7 +1844,7 @@
       .nav-links {
         display: none;
         position: absolute;
-        top: 76px;
+        top: 70px;
         left: 0;
         right: 0;
         background: var(--bg-card);
@@ -1687,14 +1932,14 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="hero-pill">Small-Batch Cold-Ground Pantry</span>
-          <h1>Heritage Spices, <em>Sealed</em> at Peak Aroma.</h1>
+          <span class="hero-pill">Single-Origin · Cold-Ground · Small-Batch</span>
+          <h1>India’s finest flavours, <em>sealed</em> at their peak.</h1>
           <p class="hero-lead">
-            From golden Erode turmeric and smoky Guntur chilli to fragrant Idukki garam masala — every 100g Perihom pouch is milled cool, packed small-batch in Faridabad, and free of artificial colors or fillers.
+            From golden Erode turmeric to smoky Guntur chilli, every Perihom spice begins with a place, a harvest, and a patient craft. Milled in small batches and sealed for the aroma nature intended.
           </p>
           <div class="hero-ctas">
-            <a href="#collection" class="btn btn-primary">Explore the Collection</a>
-            <a href="#origins" class="btn btn-outline">Trace Indian Origins</a>
+            <a href="#collection" class="btn btn-primary">Discover the collection</a>
+            <a href="#origins" class="btn btn-outline">Explore our origins</a>
           </div>
           <div class="hero-metrics">
             <div>
@@ -1902,7 +2147,7 @@
         <div class="section-head">
           <span class="eyebrow">Signature Pantry</span>
           <h2>Small-Batch Spices &amp; Collector Boxes</h2>
-          <p>Toggle pack sizes directly on each pouch to see live pricing and weight labels, or click any pouch to inspect flavor notes.</p>
+          <p>Distinctive harvests, carefully milled and beautifully considered. Find the spice that brings a little more depth to the everyday.</p>
         </div>
 
         <div class="filter-bar" id="filterBar">
