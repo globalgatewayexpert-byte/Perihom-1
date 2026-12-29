@@ -1,0 +1,3138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perihome — Small-Batch Single-Origin Indian Spices</title>
+  <meta name="description" content="Perihome crafts small-batch, cold-ground single-origin Indian spices and blended masalas. By Indicflow Solutions LLP, Faridabad, Haryana." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ================================================================
+       PERIHOME LUXURY STOREFRONT — DESIGN TOKENS & 4 SWITCHABLE THEMES
+       Edit or copy your favorite theme tokens directly from here
+       or click "Copy Chosen Theme CSS" in the Brand Aesthetic section.
+    ================================================================ */
+    :root,
+    [data-theme="obsidian"] {
+      --bg: #120e0b;
+      --bg-elev: #1b1511;
+      --bg-card: #201813;
+      --bg-soft: #2a2019;
+      --surface-glass: rgba(27, 21, 17, 0.86);
+      --text: #f5efe3;
+      --text-muted: #c2b4a0;
+      --text-dim: #958672;
+      --primary: #c9a24b;
+      --primary-hover: #ddb962;
+      --primary-ink: #17110a;
+      --accent: #d96b27;
+      --border: rgba(201, 162, 75, 0.24);
+      --border-strong: rgba(201, 162, 75, 0.48);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.52);
+      --glow: rgba(201, 162, 75, 0.16);
+      --pouch-highlight: rgba(255, 240, 200, 0.24);
+      --map-land: #2c221a;
+      --map-stroke: rgba(201, 162, 75, 0.45);
+      --badge-bg: rgba(201, 162, 75, 0.14);
+      --theme-label: "Heritage Obsidian";
+      --noise-opacity: 0.045;
+    }
+
+    [data-theme="saffron"] {
+      --bg: #faf4e8;
+      --bg-elev: #f3ead8;
+      --bg-card: #fffcf5;
+      --bg-soft: #eee2ca;
+      --surface-glass: rgba(250, 244, 232, 0.9);
+      --text: #2a1810;
+      --text-muted: #624636;
+      --text-dim: #886c5a;
+      --primary: #9e4716;
+      --primary-hover: #b8561e;
+      --primary-ink: #fffaf0;
+      --accent: #b8860b;
+      --border: rgba(158, 71, 22, 0.19);
+      --border-strong: rgba(158, 71, 22, 0.4);
+      --shadow: 0 22px 50px rgba(68, 34, 15, 0.12);
+      --glow: rgba(184, 134, 11, 0.14);
+      --pouch-highlight: rgba(255, 255, 255, 0.34);
+      --map-land: #eadac0;
+      --map-stroke: rgba(158, 71, 22, 0.42);
+      --badge-bg: rgba(158, 71, 22, 0.1);
+      --theme-label: "Royal Saffron Ivory";
+      --noise-opacity: 0.032;
+    }
+
+    [data-theme="emerald"] {
+      --bg: #0c1f17;
+      --bg-elev: #122b20;
+      --bg-card: #163327;
+      --bg-soft: #1d4031;
+      --surface-glass: rgba(12, 31, 23, 0.88);
+      --text: #f1efe4;
+      --text-muted: #b8cbbd;
+      --text-dim: #86a08d;
+      --primary: #d8be7d;
+      --primary-hover: #e7d199;
+      --primary-ink: #0f241b;
+      --accent: #ce8238;
+      --border: rgba(216, 190, 125, 0.24);
+      --border-strong: rgba(216, 190, 125, 0.48);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.46);
+      --glow: rgba(216, 190, 125, 0.15);
+      --pouch-highlight: rgba(255, 248, 220, 0.2);
+      --map-land: #1f4434;
+      --map-stroke: rgba(216, 190, 125, 0.46);
+      --badge-bg: rgba(216, 190, 125, 0.13);
+      --theme-label: "Malabar Botanical";
+      --noise-opacity: 0.04;
+    }
+
+    [data-theme="terracotta"] {
+      --bg: #f4e8dc;
+      --bg-elev: #ebdacb;
+      --bg-card: #fbf5ee;
+      --bg-soft: #e3ccb8;
+      --surface-glass: rgba(244, 232, 220, 0.9);
+      --text: #26140d;
+      --text-muted: #654032;
+      --text-dim: #8c6352;
+      --primary: #9c3e20;
+      --primary-hover: #b64c29;
+      --primary-ink: #fff6ee;
+      --accent: #a67827;
+      --border: rgba(156, 62, 32, 0.2);
+      --border-strong: rgba(156, 62, 32, 0.42);
+      --shadow: 0 22px 50px rgba(58, 24, 12, 0.13);
+      --glow: rgba(156, 62, 32, 0.12);
+      --pouch-highlight: rgba(255, 250, 244, 0.3);
+      --map-land: #dfc4ad;
+      --map-stroke: rgba(156, 62, 32, 0.42);
+      --badge-bg: rgba(156, 62, 32, 0.11);
+      --theme-label: "Terracotta Bazaar";
+      --noise-opacity: 0.036;
+    }
+
+    /* ================================================================
+       RESET & BASE
+    ================================================================ */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+      overflow-x: hidden;
+      transition: background-color 0.45s ease, color 0.35s ease;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Tactile linen/paper grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 900;
+      opacity: var(--noise-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    h1, h2, h3, h4, .serif {
+      font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    img, svg {
+      display: block;
+    }
+
+    .container {
+      width: min(1240px, calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 5.5rem 0;
+      position: relative;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 0.9rem;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: var(--primary);
+      opacity: 0.65;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3.25rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      margin-bottom: 0.9rem;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .filigree-divider {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0.5rem 0;
+      opacity: 0.75;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.85rem 1.7rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+      transition: transform 0.2s ease, background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-ink);
+      box-shadow: 0 10px 26px var(--glow);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      background: var(--badge-bg);
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 0.58rem 1.1rem;
+      font-size: 0.8rem;
+    }
+
+    /* ================================================================
+       ANNOUNCEMENT BAR & HEADER
+    ================================================================ */
+    .announcement {
+      background: var(--primary);
+      color: var(--primary-ink);
+      text-align: center;
+      padding: 0.5rem 1rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .announcement strong {
+      letter-spacing: 0.08em;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 600;
+      background: var(--surface-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: background-color 0.35s ease, border-color 0.35s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.2rem;
+      height: 76px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      flex-shrink: 0;
+    }
+
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-wordmark span:first-child {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .brand-wordmark span:last-child {
+      font-size: 0.62rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.65rem;
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 1px;
+      background: var(--primary);
+      transform: scaleX(0);
+      transition: transform 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .swatch-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.32rem 0.5rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+    }
+
+    .swatch-btn {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+      position: relative;
+    }
+
+    .swatch-btn:hover {
+      transform: scale(1.14);
+    }
+
+    .swatch-btn.active {
+      border-color: var(--text);
+      transform: scale(1.12);
+    }
+
+    .swatch-obsidian { background: linear-gradient(135deg, #1b1511 50%, #c9a24b 50%); }
+    .swatch-saffron { background: linear-gradient(135deg, #faf4e8 50%, #9e4716 50%); }
+    .swatch-emerald { background: linear-gradient(135deg, #0c1f17 50%, #d8be7d 50%); }
+    .swatch-terracotta { background: linear-gradient(135deg, #f4e8dc 50%, #9c3e20 50%); }
+
+    .cart-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.52rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elev);
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .cart-trigger:hover {
+      border-color: var(--primary);
+      background: var(--badge-bg);
+    }
+
+    .cart-count {
+      min-width: 21px;
+      height: 21px;
+      padding-inline: 5px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: var(--primary-ink);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ================================================================
+       HERO
+    ================================================================ */
+    .hero {
+      padding: 4.5rem 0 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 640px;
+      height: 640px;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--glow) 0%, transparent 68%);
+      top: -120px;
+      right: -120px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 3rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.42rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--badge-bg);
+      color: var(--primary);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 1.3rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.85rem, 5.6vw, 4.75rem);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    .hero-lead {
+      font-size: 1.06rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.2rem;
+      padding-top: 1.65rem;
+      border-top: 1px solid var(--border);
+      max-width: 500px;
+    }
+
+    .hero-metrics strong {
+      display: block;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.55rem;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+
+    .hero-metrics span {
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      letter-spacing: 0.03em;
+    }
+
+    .hero-art-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .mandala-ring {
+      animation: slowSpin 72s linear infinite;
+      transform-origin: 260px 260px;
+    }
+
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* ================================================================
+       MARQUEE
+    ================================================================ */
+    .marquee-wrap {
+      border-block: 1px solid var(--border);
+      background: var(--bg-elev);
+      overflow: hidden;
+      padding: 0.85rem 0;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 2.8rem;
+      white-space: nowrap;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+    }
+
+    .marquee-track span {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 2.8rem;
+    }
+
+    @keyframes marqueeScroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* ================================================================
+       BRAND AESTHETIC / LIVE THEME STUDIO
+    ================================================================ */
+    .theme-studio {
+      background: var(--bg-elev);
+      border-block: 1px solid var(--border);
+      padding: 4.5rem 0;
+    }
+
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .theme-card {
+      text-align: left;
+      padding: 1.15rem;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .theme-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+    }
+
+    .theme-card.active {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 1px var(--primary), var(--shadow);
+    }
+
+    .theme-preview-strip {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      height: 52px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 0.9rem;
+      border: 1px solid rgba(128, 128, 128, 0.22);
+    }
+
+    .theme-card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.22rem;
+    }
+
+    .theme-card p {
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    .theme-studio-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.35rem;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+    }
+
+    .theme-studio-bar span {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* ================================================================
+       PRODUCTS CATALOG
+    ================================================================ */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-pill {
+      padding: 0.58rem 1.25rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--primary);
+      color: var(--text);
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-ink);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.6rem;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow);
+    }
+
+    .product-visual {
+      position: relative;
+      padding: 1.6rem 1.2rem 1rem;
+      background: radial-gradient(circle at 50% 42%, var(--glow) 0%, var(--bg-soft) 95%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 256px;
+      cursor: pointer;
+    }
+
+    .product-visual svg {
+      transition: transform 0.35s ease;
+    }
+
+    .product-card:hover .product-visual svg {
+      transform: translateY(-5px) scale(1.03);
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--primary);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .quick-view-chip {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      padding: 0.32rem 0.75rem;
+      border-radius: 999px;
+      background: var(--surface-glass);
+      border: 1px solid var(--border);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text);
+      backdrop-filter: blur(8px);
+    }
+
+    .product-body {
+      padding: 1.35rem 1.4rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-origin {
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .product-body h3 {
+      font-size: 1.52rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .product-hindi {
+      font-size: 0.82rem;
+      color: var(--text-dim);
+      margin-bottom: 0.65rem;
+      font-style: italic;
+    }
+
+    .product-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+
+    .size-row {
+      display: flex;
+      gap: 0.45rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .size-btn {
+      flex: 1;
+      padding: 0.42rem 0.3rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: all 0.2s ease;
+    }
+
+    .size-btn.active {
+      border-color: var(--primary);
+      background: var(--badge-bg);
+      color: var(--primary);
+    }
+
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .price-block strong {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.65rem;
+      line-height: 1;
+      color: var(--text);
+    }
+
+    .price-block span {
+      display: block;
+      font-size: 0.71rem;
+      color: var(--text-dim);
+    }
+
+    /* ================================================================
+       INDIA SPICE ORIGIN MAP
+    ================================================================ */
+    .origin-section {
+      background: var(--bg-elev);
+      border-block: 1px solid var(--border);
+    }
+
+    .origin-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .map-canvas {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 1.5rem;
+      position: relative;
+      box-shadow: var(--shadow);
+    }
+
+    .map-pin {
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .map-pin circle.pulse {
+      animation: pinPulse 2.4s ease-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    .map-pin.active circle.core {
+      stroke: var(--text);
+      stroke-width: 2.5;
+    }
+
+    @keyframes pinPulse {
+      0% { transform: scale(0.9); opacity: 0.8; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+
+    .origin-detail-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 24px;
+      padding: 2.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .origin-selector {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .origin-chip {
+      padding: 0.42rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: all 0.2s ease;
+    }
+
+    .origin-chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: var(--primary-ink);
+    }
+
+    .origin-detail-card h3 {
+      font-size: 2rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .origin-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin: 1.3rem 0 1.6rem;
+    }
+
+    .origin-stat {
+      padding: 0.85rem 1rem;
+      border-radius: 14px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+    }
+
+    .origin-stat small {
+      display: block;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--text-dim);
+      margin-bottom: 0.18rem;
+    }
+
+    .origin-stat strong {
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    /* ================================================================
+       CRAFT PHILOSOPHY
+    ================================================================ */
+    .craft-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .craft-card {
+      padding: 2rem 1.8rem;
+      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .craft-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: var(--badge-bg);
+      border: 1px solid var(--border-strong);
+      margin: 0 auto 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+    }
+
+    .craft-card h3 {
+      font-size: 1.55rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .craft-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* ================================================================
+       KITCHEN PAIRINGS & RECIPES
+    ================================================================ */
+    .pairing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .pairing-card {
+      border-radius: 22px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .pairing-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-strong);
+    }
+
+    .pairing-art {
+      background: var(--bg-soft);
+      padding: 1.6rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pairing-body {
+      padding: 1.45rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pairing-body h3 {
+      font-size: 1.55rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .pairing-body p {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+      flex: 1;
+    }
+
+    /* ================================================================
+       DRY FRUITS RESERVE TEASER
+    ================================================================ */
+    .reserve-box {
+      border-radius: 28px;
+      border: 1px solid var(--border-strong);
+      background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-soft) 100%);
+      padding: 3.2rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .reserve-box h2 {
+      font-size: clamp(2rem, 3.6vw, 2.9rem);
+      margin-bottom: 0.85rem;
+    }
+
+    .reserve-box p {
+      color: var(--text-muted);
+      margin-bottom: 1.6rem;
+    }
+
+    .notify-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      max-width: 480px;
+    }
+
+    .notify-form input {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.82rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .notify-form input:focus {
+      border-color: var(--primary);
+    }
+
+    .notify-msg {
+      margin-top: 0.65rem;
+      font-size: 0.84rem;
+      color: var(--primary);
+      min-height: 1.2em;
+    }
+
+    /* ================================================================
+       FAQ ACCORDION
+    ================================================================ */
+    .faq-list {
+      max-width: 780px;
+      margin-inline: auto;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--bg-card);
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      padding: 1.15rem 1.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+
+    .faq-q span.plus {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.open .faq-q span.plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .faq-a p {
+      padding: 0 1.4rem 1.25rem;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* ================================================================
+       FOOTER
+    ================================================================ */
+    .site-footer {
+      background: var(--bg-elev);
+      border-top: 1px solid var(--border);
+      padding: 4rem 0 2.2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+      gap: 2.4rem;
+      margin-bottom: 2.8rem;
+    }
+
+    .footer-grid h4 {
+      font-size: 1.2rem;
+      margin-bottom: 0.95rem;
+      color: var(--primary);
+    }
+
+    .footer-grid p,
+    .footer-grid li {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      margin-bottom: 0.5rem;
+      list-style: none;
+    }
+
+    .footer-grid a:hover {
+      color: var(--primary);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: var(--text-dim);
+    }
+
+    /* ================================================================
+       CART DRAWER & MODALS
+    ================================================================ */
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.62);
+      backdrop-filter: blur(4px);
+      z-index: 800;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+
+    .backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      height: 100dvh;
+      width: min(440px, 100vw);
+      background: var(--bg-card);
+      border-left: 1px solid var(--border-strong);
+      z-index: 850;
+      transform: translateX(102%);
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+      display: flex;
+      flex-direction: column;
+      box-shadow: -20px 0 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .cart-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-head {
+      padding: 1.25rem 1.45rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-head h3 {
+      font-size: 1.55rem;
+    }
+
+    .icon-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .icon-close:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .shipping-meter {
+      padding: 0.9rem 1.45rem;
+      background: var(--bg-elev);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+    }
+
+    .meter-track {
+      height: 7px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      overflow: hidden;
+      margin-top: 0.5rem;
+    }
+
+    .meter-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--primary));
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      padding: 1rem 1.45rem;
+      display: grid;
+      gap: 0.85rem;
+      align-content: start;
+    }
+
+    .cart-empty {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--text-dim);
+    }
+
+    .cart-item {
+      display: grid;
+      grid-template-columns: 64px 1fr auto;
+      gap: 0.85rem;
+      align-items: center;
+      padding: 0.85rem;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+    }
+
+    .cart-thumb {
+      width: 64px;
+      height: 72px;
+      border-radius: 10px;
+      background: var(--bg-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .cart-item h4 {
+      font-size: 1.05rem;
+      margin-bottom: 0.1rem;
+    }
+
+    .cart-item small {
+      color: var(--text-dim);
+      font-size: 0.76rem;
+    }
+
+    .qty-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.45rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.18rem 0.5rem;
+      background: var(--bg-card);
+    }
+
+    .qty-row button {
+      width: 22px;
+      height: 22px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .qty-row span {
+      min-width: 18px;
+      text-align: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .cart-foot {
+      padding: 1.15rem 1.45rem 1.4rem;
+      border-top: 1px solid var(--border);
+      background: var(--bg-elev);
+    }
+
+    .coupon-row {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .coupon-row input {
+      flex: 1;
+      padding: 0.58rem 0.9rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+    }
+
+    .coupon-note {
+      font-size: 0.76rem;
+      color: var(--primary);
+      margin-bottom: 0.65rem;
+      min-height: 1em;
+    }
+
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 0.35rem;
+    }
+
+    .summary-line.total {
+      margin-top: 0.6rem;
+      padding-top: 0.6rem;
+      border-top: 1px solid var(--border);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* Modals */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 880;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.2rem;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .modal.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-panel {
+      width: min(760px, 100%);
+      max-height: 90dvh;
+      overflow-y: auto;
+      border-radius: 26px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow);
+      padding: 2rem;
+      position: relative;
+      transform: translateY(14px);
+      transition: transform 0.28s ease;
+    }
+
+    .modal.open .modal-panel {
+      transform: translateY(0);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+    }
+
+    .qv-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .qv-art {
+      background: radial-gradient(circle at 50% 45%, var(--glow) 0%, var(--bg-soft) 92%);
+      border-radius: 18px;
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .flavor-meters {
+      display: grid;
+      gap: 0.55rem;
+      margin: 1.1rem 0 1.4rem;
+    }
+
+    .flavor-row {
+      display: grid;
+      grid-template-columns: 82px 1fr 34px;
+      gap: 0.6rem;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .flavor-track {
+      height: 6px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      overflow: hidden;
+    }
+
+    .flavor-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+    }
+
+    .checkout-form {
+      display: grid;
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+
+    .checkout-form label {
+      display: grid;
+      gap: 0.3rem;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .checkout-form input,
+    .checkout-form textarea {
+      width: 100%;
+      padding: 0.7rem 0.95rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.9rem;
+    }
+
+    .demo-banner {
+      padding: 0.7rem 1rem;
+      border-radius: 12px;
+      background: var(--badge-bg);
+      border: 1px solid var(--border-strong);
+      color: var(--primary);
+      font-size: 0.8rem;
+      margin-top: 0.9rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translate(-50%, 90px);
+      background: var(--bg-card);
+      border: 1px solid var(--primary);
+      color: var(--text);
+      padding: 0.75rem 1.35rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      z-index: 950;
+      opacity: 0;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      pointer-events: none;
+    }
+
+    .toast.show {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .origin-grid,
+      .reserve-box {
+        grid-template-columns: 1fr;
+      }
+      .product-grid,
+      .craft-grid,
+      .pairing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .theme-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: var(--bg-card);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        padding: 1.2rem;
+        gap: 1rem;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .product-grid,
+      .craft-grid,
+      .pairing-grid,
+      .theme-grid,
+      .footer-grid,
+      .qv-grid {
+        grid-template-columns: 1fr;
+      }
+      .section {
+        padding: 3.8rem 0;
+      }
+      .reserve-box {
+        padding: 2rem 1.4rem;
+      }
+      .swatch-bar {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Announcement Strip -->
+  <div class="announcement">
+    Complimentary shipping across India above ₹499 &nbsp;•&nbsp; Use code <strong>PERIFIRST</strong> for 10% off your first order
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Perihome Home">
+        <span id="headerLogo"></span>
+        <span class="brand-wordmark">
+          <span>Perihome</span>
+          <span>Heirloom Spices</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#collection">Collection</a>
+        <a href="#themes">Themes</a>
+        <a href="#origins">Origins</a>
+        <a href="#pairings">Pairings</a>
+        <a href="#dryfruits">Dry Fruits</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="swatch-bar" aria-label="Quick Theme Switcher">
+          <button class="swatch-btn swatch-obsidian" data-set-theme="obsidian" title="Heritage Obsidian"></button>
+          <button class="swatch-btn swatch-saffron" data-set-theme="saffron" title="Royal Saffron Ivory"></button>
+          <button class="swatch-btn swatch-emerald" data-set-theme="emerald" title="Malabar Botanical"></button>
+          <button class="swatch-btn swatch-terracotta" data-set-theme="terracotta" title="Terracotta Bazaar"></button>
+        </div>
+
+        <button class="cart-trigger" id="openCartBtn" aria-label="Open shopping bag">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>Bag</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-pill">Small-Batch Cold-Ground Pantry</span>
+          <h1>Heritage Spices, <em>Sealed</em> at Peak Aroma.</h1>
+          <p class="hero-lead">
+            From golden Erode turmeric and smoky Guntur chilli to fragrant Idukki garam masala — every 100g Perihome pouch is milled cool, packed small-batch in Faridabad, and free of artificial colors or fillers.
+          </p>
+          <div class="hero-ctas">
+            <a href="#collection" class="btn btn-primary">Explore the Collection</a>
+            <a href="#origins" class="btn btn-outline">Trace Indian Origins</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <strong>5 Core</strong>
+              <span>Signature Origins</span>
+            </div>
+            <div>
+              <strong>100g–500g</strong>
+              <span>Aroma-Lock Pouches</span>
+            </div>
+            <div>
+              <strong>₹499+</strong>
+              <span>Free Pan-India Ship</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art-wrap" aria-hidden="true">
+          <svg viewBox="0 0 520 520" width="100%" style="max-width:480px;">
+            <defs>
+              <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#c9a24b" stop-opacity="0.22"/>
+                <stop offset="70%" stop-color="#c9a24b" stop-opacity="0.04"/>
+                <stop offset="100%" stop-color="#c9a24b" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="brassRing" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f0d998"/>
+                <stop offset="50%" stop-color="#b88b32"/>
+                <stop offset="100%" stop-color="#7d5818"/>
+              </linearGradient>
+              <radialGradient id="katoriRim" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#eed697"/>
+                <stop offset="55%" stop-color="#b68731"/>
+                <stop offset="100%" stop-color="#5d3f12"/>
+              </radialGradient>
+              <radialGradient id="spiceHaldi" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#ffdc54"/>
+                <stop offset="65%" stop-color="#d8920a"/>
+                <stop offset="100%" stop-color="#8b5504"/>
+              </radialGradient>
+              <radialGradient id="spiceMirch" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#e54d35"/>
+                <stop offset="65%" stop-color="#a61e12"/>
+                <stop offset="100%" stop-color="#5e0d08"/>
+              </radialGradient>
+              <radialGradient id="spiceDhaniya" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#c9b46e"/>
+                <stop offset="65%" stop-color="#8a7438"/>
+                <stop offset="100%" stop-color="#4e401d"/>
+              </radialGradient>
+              <radialGradient id="spiceGaram" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#a86d44"/>
+                <stop offset="65%" stop-color="#6a3b1e"/>
+                <stop offset="100%" stop-color="#3a1e0e"/>
+              </radialGradient>
+              <radialGradient id="spiceJeera" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#d8ad62"/>
+                <stop offset="65%" stop-color="#996d2c"/>
+                <stop offset="100%" stop-color="#563b14"/>
+              </radialGradient>
+            </defs>
+
+            <circle cx="260" cy="260" r="245" fill="url(#heroGlow)" />
+
+            <!-- Slowly Rotating Brass Mandala Compass -->
+            <g class="mandala-ring">
+              <circle cx="260" cy="260" r="228" fill="none" stroke="url(#brassRing)" stroke-width="1" stroke-dasharray="4 7" opacity="0.72"/>
+              <circle cx="260" cy="260" r="210" fill="none" stroke="url(#brassRing)" stroke-width="1.3" opacity="0.52"/>
+              <g stroke="url(#brassRing)" stroke-width="1.2" opacity="0.55">
+                <line x1="260" y1="22" x2="260" y2="48"/><line x1="260" y1="472" x2="260" y2="498"/>
+                <line x1="22" y1="260" x2="48" y2="260"/><line x1="472" y1="260" x2="498" y2="260"/>
+                <line x1="92" y1="92" x2="112" y2="112"/><line x1="408" y1="408" x2="428" y2="428"/>
+                <line x1="428" y1="92" x2="408" y2="112"/><line x1="112" y1="408" x2="92" y2="428"/>
+              </g>
+              <g fill="none" stroke="url(#brassRing)" stroke-width="0.9" opacity="0.38">
+                <path d="M260 56 C278 100 290 120 260 156 C230 120 242 100 260 56Z"/>
+                <path d="M260 464 C278 420 290 400 260 364 C230 400 242 420 260 464Z"/>
+                <path d="M56 260 C100 242 120 230 156 260 C120 290 100 278 56 260Z"/>
+                <path d="M464 260 C420 242 400 230 364 260 C400 290 420 278 464 260Z"/>
+              </g>
+            </g>
+
+            <!-- Outer Masala Dabba Tray -->
+            <circle cx="260" cy="260" r="170" fill="url(#katoriRim)" opacity="0.95"/>
+            <circle cx="260" cy="260" r="160" fill="#1b140e" stroke="#e4c67c" stroke-width="1.2" opacity="0.94"/>
+
+            <!-- 5 Brass Katoris (Arranged in Heritage Star Pattern) -->
+            <!-- Top: Haldi -->
+            <g transform="translate(260,164)">
+              <circle r="48" fill="url(#katoriRim)"/>
+              <circle r="42" fill="url(#spiceHaldi)"/>
+              <ellipse cx="-11" cy="-12" rx="18" ry="10" fill="#fff099" opacity="0.28"/>
+              <text y="60" text-anchor="middle" fill="#e6cf98" font-family="DM Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="1.6">TURMERIC</text>
+            </g>
+            <!-- Right Top: Red Chilli -->
+            <g transform="translate(352,231)">
+              <circle r="48" fill="url(#katoriRim)"/>
+              <circle r="42" fill="url(#spiceMirch)"/>
+              <ellipse cx="-11" cy="-12" rx="17" ry="10" fill="#ff9e8c" opacity="0.24"/>
+              <text y="60" text-anchor="middle" fill="#e6cf98" font-family="DM Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">CHILLI</text>
+            </g>
+            <!-- Right Bottom: Garam Masala -->
+            <g transform="translate(317,338)">
+              <circle r="48" fill="url(#katoriRim)"/>
+              <circle r="42" fill="url(#spiceGaram)"/>
+              <ellipse cx="-11" cy="-12" rx="16" ry="9" fill="#d9ab84" opacity="0.22"/>
+              <text y="60" text-anchor="middle" fill="#e6cf98" font-family="DM Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">GARAM</text>
+            </g>
+            <!-- Left Bottom: Cumin -->
+            <g transform="translate(203,338)">
+              <circle r="48" fill="url(#katoriRim)"/>
+              <circle r="42" fill="url(#spiceJeera)"/>
+              <ellipse cx="-10" cy="-12" rx="16" ry="9" fill="#f7dca4" opacity="0.25"/>
+              <text y="60" text-anchor="middle" fill="#e6cf98" font-family="DM Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">CUMIN</text>
+            </g>
+            <!-- Left Top: Coriander -->
+            <g transform="translate(168,231)">
+              <circle r="48" fill="url(#katoriRim)"/>
+              <circle r="42" fill="url(#spiceDhaniya)"/>
+              <ellipse cx="-10" cy="-12" rx="16" ry="9" fill="#eee0ad" opacity="0.26"/>
+              <text y="60" text-anchor="middle" fill="#e6cf98" font-family="DM Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">CORIANDER</text>
+            </g>
+
+            <!-- Center Crest Medallion -->
+            <circle cx="260" cy="260" r="32" fill="#17110d" stroke="url(#brassRing)" stroke-width="2.2"/>
+            <text x="260" y="268" text-anchor="middle" fill="#e9cf8f" font-family="Cormorant Garamond, Georgia, serif" font-size="27" font-weight="700">P</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Botanical Marquee -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Cold-Ground Small Batches ✦ Single-Origin Indian Harvests ✦ Zero Artificial Color ✦ Foil Aroma-Lock Pouches ✦ Packed in Faridabad</span>
+        <span>Cold-Ground Small Batches ✦ Single-Origin Indian Harvests ✦ Zero Artificial Color ✦ Foil Aroma-Lock Pouches ✦ Packed in Faridabad</span>
+      </div>
+    </div>
+
+    <!-- Live Theme Studio -->
+    <section class="theme-studio" id="themes">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:2.1rem;">
+          <span class="eyebrow">Preview Brand Aesthetic</span>
+          <h2>Switch Your Live Storefront Theme</h2>
+          <p>Tap any palette to restyle the entire storefront instantaneously, then copy the generated CSS tokens for your GitHub or Shopify theme.</p>
+        </div>
+
+        <div class="theme-grid">
+          <button class="theme-card" data-set-theme="obsidian">
+            <div class="theme-preview-strip">
+              <span style="background:#120e0b"></span>
+              <span style="background:#201813"></span>
+              <span style="background:#c9a24b"></span>
+              <span style="background:#d96b27"></span>
+            </div>
+            <h3>Heritage Obsidian</h3>
+            <p>Dark espresso velvet, antique gold foil, and warm saffron glow.</p>
+          </button>
+
+          <button class="theme-card" data-set-theme="saffron">
+            <div class="theme-preview-strip">
+              <span style="background:#faf4e8"></span>
+              <span style="background:#eee2ca"></span>
+              <span style="background:#9e4716"></span>
+              <span style="background:#b8860b"></span>
+            </div>
+            <h3>Royal Saffron Ivory</h3>
+            <p>Sunlit parchment linen with turmeric brass and deep terracotta ink.</p>
+          </button>
+
+          <button class="theme-card" data-set-theme="emerald">
+            <div class="theme-preview-strip">
+              <span style="background:#0c1f17"></span>
+              <span style="background:#1d4031"></span>
+              <span style="background:#d8be7d"></span>
+              <span style="background:#ce8238"></span>
+            </div>
+            <h3>Malabar Botanical</h3>
+            <p>Lush cardamom-forest green accented with champagne brass.</p>
+          </button>
+
+          <button class="theme-card" data-set-theme="terracotta">
+            <div class="theme-preview-strip">
+              <span style="background:#f4e8dc"></span>
+              <span style="background:#e3ccb8"></span>
+              <span style="background:#9c3e20"></span>
+              <span style="background:#a67827"></span>
+            </div>
+            <h3>Terracotta Bazaar</h3>
+            <p>Warm clay sandstone, burnt sienna earth, and dark teak typography.</p>
+          </button>
+        </div>
+
+        <div class="theme-studio-bar">
+          <span>Active Theme: <strong id="activeThemeName">Heritage Obsidian</strong> &mdash; saved automatically in your browser.</span>
+          <button class="btn btn-primary btn-sm" id="copyThemeCssBtn">Copy Chosen Theme CSS</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Collection -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Signature Pantry</span>
+          <h2>Small-Batch Spices &amp; Collector Boxes</h2>
+          <p>Toggle pack sizes directly on each pouch to see live pricing and weight labels, or click any pouch to inspect flavor notes.</p>
+        </div>
+
+        <div class="filter-bar" id="filterBar">
+          <button class="filter-pill active" data-filter="all">All</button>
+          <button class="filter-pill" data-filter="single">Single Spices</button>
+          <button class="filter-pill" data-filter="blend">Blended Masalas</button>
+          <button class="filter-pill" data-filter="combo">Combo Packs</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Filigree Divider -->
+    <div class="filigree-divider" aria-hidden="true">
+      <svg width="260" height="22" viewBox="0 0 260 22" fill="none">
+        <line x1="0" y1="11" x2="104" y2="11" stroke="currentColor" stroke-opacity="0.35"/>
+        <path d="M130 2 L139 11 L130 20 L121 11 Z" stroke="var(--primary)" stroke-width="1.3"/>
+        <circle cx="130" cy="11" r="2.5" fill="var(--primary)"/>
+        <line x1="156" y1="11" x2="260" y2="11" stroke="currentColor" stroke-opacity="0.35"/>
+      </svg>
+    </div>
+
+    <!-- Interactive India Spice Origin Map -->
+    <section class="section origin-section" id="origins">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Provenance Map</span>
+          <h2>Interactive India Spice Origin Map</h2>
+          <p>Select any harvest pin on the map to explore soil profile, harvest window, tasting aroma, and the Perihome pouch it fills.</p>
+        </div>
+
+        <div class="origin-grid">
+          <div class="map-canvas">
+            <svg viewBox="0 0 420 460" width="100%" aria-label="Map of India showing spice origin regions">
+              <!-- Stylized Artistic Silhouette of India -->
+              <path d="M150 28 C172 22 198 30 206 50 L216 74 C236 86 244 102 252 122 L286 138 C306 134 328 118 352 124 C368 130 374 148 360 162 L338 176 C322 184 316 196 312 208 L296 198 C286 192 276 202 272 220 L254 252 C238 278 214 316 202 356 L192 396 C186 420 176 436 168 438 C160 434 150 406 142 376 C128 328 116 278 106 238 C86 232 62 220 56 200 C54 186 68 174 84 170 L78 152 C68 134 84 114 106 106 L124 88 C134 68 136 42 150 28 Z"
+                    fill="var(--map-land)" stroke="var(--map-stroke)" stroke-width="2" stroke-linejoin="round"/>
+              <!-- Latitude subtle lines -->
+              <g stroke="var(--map-stroke)" stroke-width="0.6" stroke-dasharray="3 6" opacity="0.45">
+                <line x1="30" y1="150" x2="390" y2="150"/>
+                <line x1="30" y1="260" x2="390" y2="260"/>
+                <line x1="30" y1="360" x2="390" y2="360"/>
+              </g>
+              <!-- Routes connecting pins to Faridabad hub -->
+              <g id="mapRoutes" fill="none" stroke="var(--primary)" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.55"></g>
+              <!-- Faridabad Packing Hub Marker -->
+              <g transform="translate(174,126)">
+                <rect x="-4" y="-4" width="8" height="8" transform="rotate(45)" fill="var(--text)"/>
+                <text x="11" y="4" fill="var(--text)" font-family="DM Sans, sans-serif" font-size="9" font-weight="700">Faridabad Hub</text>
+              </g>
+              <!-- Interactive Origin Pins rendered by JS -->
+              <g id="mapPins"></g>
+            </svg>
+          </div>
+
+          <div class="origin-detail-card">
+            <div class="origin-selector" id="originSelector"></div>
+            <div id="originDetailBody"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft Philosophy -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">The Perihome Standard</span>
+          <h2>Milled for Essential Oils, Not Bulk</h2>
+          <p>Ordinary high-speed grinding scorches delicate aromatics before they ever reach your kitchen. Here is how we guard flavor.</p>
+        </div>
+
+        <div class="craft-grid">
+          <article class="craft-card">
+            <div class="craft-icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/><path d="M3 12h2M19 12h2"/></svg>
+            </div>
+            <h3>Low-Heat Grinding</h3>
+            <p>Slow, cool milling preserves volatile oils like curcumin in haldi, piperine notes in garam masala, and bright citrus lift in coriander.</p>
+          </article>
+
+          <article class="craft-card">
+            <div class="craft-icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10l2 14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L7 4Z"/><path d="M7 8h10"/><circle cx="12" cy="14" r="2"/></svg>
+            </div>
+            <h3>Small-Batch Aroma Seal</h3>
+            <p>Packed in UV-blocking, multi-layer stand-up pouches with resealable locks so the final spoonful smells as vivid as the first.</p>
+          </article>
+
+          <article class="craft-card">
+            <div class="craft-icon">
+              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4.5-3.2 7-7 7-11a7 7 0 1 0-14 0c0 4 2.5 7.8 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </div>
+            <h3>Traceable Indian Farms</h3>
+            <p>Every blend draws from single-belt harvests — Unjha, Ramganj Mandi, Erode, Guntur, and Idukki — with zero starch or dye fillers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kitchen Pairings -->
+    <section class="section" id="pairings" style="background: var(--bg-elev); border-block: 1px solid var(--border);">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Kitchen Pairings</span>
+          <h2>Everyday Classics, Elevated</h2>
+          <p>Explore blooming tips for our three favorite home-cooked bowls, and add the paired Perihome spices to your bag in one click.</p>
+        </div>
+
+        <div class="pairing-grid" id="pairingGrid"></div>
+      </div>
+    </section>
+
+    <!-- Dry Fruits Reserve Teaser -->
+    <section class="section" id="dryfruits">
+      <div class="container">
+        <div class="reserve-box">
+          <div>
+            <span class="eyebrow">Coming Next</span>
+            <h2>Perihome Dry Fruits Reserve</h2>
+            <p>
+              Soon joining our pantry: hand-graded Mamra almonds, Kashmiri snow-white walnut kernels, and roasted green pistachios in reusable apothecary pouches. Join the early-access list for launch pricing.
+            </p>
+            <form class="notify-form" id="notifyForm">
+              <input type="email" id="notifyEmail" placeholder="Enter your email for launch access" required />
+              <button type="submit" class="btn btn-primary">Notify Me</button>
+            </form>
+            <div class="notify-msg" id="notifyMsg"></div>
+          </div>
+
+          <div aria-hidden="true" style="display:flex; justify-content:center;">
+            <svg viewBox="0 0 340 220" width="100%" style="max-width:340px;">
+              <defs>
+                <linearGradient id="jarGlass" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+                  <stop offset="28%" stop-color="#ffffff" stop-opacity="0.06"/>
+                  <stop offset="76%" stop-color="#000000" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="#ffffff" stop-opacity="0.2"/>
+                </linearGradient>
+                <linearGradient id="lidBrass" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#7c5718"/>
+                  <stop offset="45%" stop-color="#f0d58f"/>
+                  <stop offset="100%" stop-color="#8b621c"/>
+                </linearGradient>
+              </defs>
+              <!-- Jar 1: Almonds -->
+              <g transform="translate(24,42)">
+                <rect x="8" y="24" width="76" height="128" rx="18" fill="#5e3a20" stroke="#c9a24b" stroke-opacity="0.45"/>
+                <rect x="18" y="42" width="56" height="96" rx="10" fill="#8f5c34"/>
+                <g fill="#c98e54" opacity="0.88">
+                  <ellipse cx="34" cy="64" rx="10" ry="6" transform="rotate(-24 34 64)"/>
+                  <ellipse cx="56" cy="70" rx="10" ry="6" transform="rotate(20 56 70)"/>
+                  <ellipse cx="42" cy="90" rx="11" ry="6" transform="rotate(14 42 90)"/>
+                  <ellipse cx="56" cy="112" rx="10" ry="6" transform="rotate(-18 56 112)"/>
+                  <ellipse cx="33" cy="122" rx="9" ry="5" transform="rotate(12 33 122)"/>
+                </g>
+                <rect x="8" y="24" width="76" height="128" rx="18" fill="url(#jarGlass)"/>
+                <rect x="16" y="8" width="60" height="20" rx="6" fill="url(#lidBrass)"/>
+                <text x="46" y="170" text-anchor="middle" fill="var(--primary)" font-size="9" font-weight="700" letter-spacing="1.2">ALMONDS</text>
+              </g>
+              <!-- Jar 2: Pistachios (Center Tall) -->
+              <g transform="translate(122,18)">
+                <rect x="6" y="26" width="84" height="150" rx="20" fill="#3a4c2a" stroke="#c9a24b" stroke-opacity="0.55"/>
+                <rect x="16" y="46" width="64" height="114" rx="12" fill="#5e783d"/>
+                <g fill="#a3bc67" opacity="0.9">
+                  <ellipse cx="36" cy="68" rx="9" ry="5.5" transform="rotate(-28 36 68)"/>
+                  <ellipse cx="60" cy="78" rx="9" ry="5.5" transform="rotate(22 60 78)"/>
+                  <ellipse cx="40" cy="100" rx="10" ry="6" transform="rotate(10 40 100)"/>
+                  <ellipse cx="62" cy="120" rx="9" ry="5.5" transform="rotate(-20 62 120)"/>
+                  <ellipse cx="38" cy="138" rx="9" ry="5.5" transform="rotate(18 38 138)"/>
+                </g>
+                <rect x="6" y="26" width="84" height="150" rx="20" fill="url(#jarGlass)"/>
+                <rect x="16" y="8" width="64" height="22" rx="6" fill="url(#lidBrass)"/>
+                <text x="48" y="194" text-anchor="middle" fill="var(--primary)" font-size="9" font-weight="700" letter-spacing="1.2">PISTACHIOS</text>
+              </g>
+              <!-- Jar 3: Walnuts -->
+              <g transform="translate(226,42)">
+                <rect x="8" y="24" width="76" height="128" rx="18" fill="#462d1c" stroke="#c9a24b" stroke-opacity="0.45"/>
+                <rect x="18" y="42" width="56" height="96" rx="10" fill="#704b31"/>
+                <g fill="#b58d68" opacity="0.88">
+                  <circle cx="36" cy="68" r="9"/><circle cx="58" cy="84" r="9"/>
+                  <circle cx="38" cy="106" r="10"/><circle cx="56" cy="122" r="8"/>
+                </g>
+                <rect x="8" y="24" width="76" height="128" rx="18" fill="url(#jarGlass)"/>
+                <rect x="16" y="8" width="60" height="20" rx="6" fill="url(#lidBrass)"/>
+                <text x="46" y="170" text-anchor="middle" fill="var(--primary)" font-size="9" font-weight="700" letter-spacing="1.2">WALNUTS</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Questions</span>
+          <h2>Frequently Asked</h2>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:0.65rem; margin-bottom:0.85rem;">
+            <span id="footerLogo"></span>
+            <span class="brand-wordmark">
+              <span>Perihome</span>
+              <span>Indicflow Solutions LLP</span>
+            </span>
+          </div>
+          <p>Small-batch Indian spices and blended masalas curated for home kitchens that notice real aroma.</p>
+          <p style="font-size:0.78rem; color:var(--text-dim); margin-top:0.8rem;" id="fssaiLine"></p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#collection">Spices Collection</a></li>
+            <li><a href="#origins">Origin Map</a></li>
+            <li><a href="#pairings">Kitchen Pairings</a></li>
+            <li><a href="#dryfruits">Dry Fruits Reserve</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Policies &amp; Care</h4>
+          <ul>
+            <li><a href="#faq">Shipping &amp; Delivery</a></li>
+            <li><a href="#faq">Storage Guide</a></li>
+            <li><a href="#faq">Bulk &amp; Gifting</a></li>
+            <li><a href="#themes">Theme CSS Studio</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Business Details</h4>
+          <p><strong>Indicflow Solutions LLP</strong></p>
+          <p>Faridabad, Haryana, India</p>
+          <p id="contactEmailLine"></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Perihome by Indicflow Solutions LLP. All rights reserved.</span>
+        <span>Frontend showcase build — edit STORE_CONFIG inside index.html to customize.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <h3>Your Spice Bag</h3>
+      <button class="icon-close" id="closeCartBtn" aria-label="Close bag">&times;</button>
+    </div>
+
+    <div class="shipping-meter">
+      <div id="shippingMsg">Add ₹499 more for complimentary shipping.</div>
+      <div class="meter-track"><div class="meter-fill" id="shippingFill"></div></div>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-foot">
+      <div class="coupon-row">
+        <input type="text" id="couponInput" placeholder="Coupon (try PERIFIRST)" />
+        <button class="btn btn-outline btn-sm" id="applyCouponBtn">Apply</button>
+      </div>
+      <div class="coupon-note" id="couponNote"></div>
+
+      <div class="summary-line"><span>Subtotal</span><strong id="subTotalVal">₹0</strong></div>
+      <div class="summary-line" id="discountRow" style="display:none;"><span>Discount (10%)</span><strong id="discountVal" style="color:var(--primary);">-₹0</strong></div>
+      <div class="summary-line"><span>Shipping</span><strong id="shippingVal">₹59</strong></div>
+      <div class="summary-line total"><span>Total</span><strong id="grandTotalVal">₹0</strong></div>
+
+      <button class="btn btn-primary" id="checkoutBtn" style="width:100%; margin-top:0.95rem;">Proceed to Demo Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="quickViewModal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="icon-close modal-close" data-close-modal="quickViewModal" aria-label="Close modal">&times;</button>
+      <div id="qvContent"></div>
+    </div>
+  </div>
+
+  <!-- Recipe Pairing Modal -->
+  <div class="modal" id="recipeModal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="icon-close modal-close" data-close-modal="recipeModal" aria-label="Close modal">&times;</button>
+      <div id="recipeContent"></div>
+    </div>
+  </div>
+
+  <!-- Demo Checkout Modal -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-panel" style="max-width:540px;">
+      <button class="icon-close modal-close" data-close-modal="checkoutModal" aria-label="Close modal">&times;</button>
+      <div id="checkoutContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* ================================================================
+       STORE CONFIGURATION — EDIT HERE BEFORE PUBLISHING
+    ================================================================ */
+    const STORE_CONFIG = {
+      brandName: "Perihome",
+      companyName: "Indicflow Solutions LLP",
+      city: "Faridabad, Haryana, India",
+      contactEmail: "hello@perihome.in", // Update to your live support email
+      fssaiStatus: "FSSAI Registration: Pending Approval (Central e-Commerce)", // Paste approved 14-digit license number here
+      freeShippingThreshold: 499,
+      shippingFee: 59,
+      coupons: {
+        PERIFIRST: { pct: 10, label: "10% off your first order" }
+      }
+    };
+
+    const PRODUCTS = [
+      {
+        id: "turmeric",
+        title: "Erode Turmeric Powder",
+        hindi: "Haldi • Curcumin-Rich",
+        category: "single",
+        badge: "Single Origin",
+        origin: "Erode, Tamil Nadu",
+        color: "#d9920d",
+        colorDark: "#8f5904",
+        pouchBg: "#2b200c",
+        shortDesc: "Warm golden glow and earthy sweetness from sun-cured Salem/Erode fingers, cold-ground in small runs.",
+        prices: { "100g": 115, "200g": 215, "500g": 495 },
+        flavors: { Aroma: 84, Heat: 18, Earthiness: 92, Warmth: 78 },
+        pairings: "Daily tadka dals, golden milk lattes, sabzis, and marinades."
+      },
+      {
+        id: "red-chilli",
+        title: "Guntur Red Chilli Powder",
+        hindi: "Lal Mirch • Balanced Heat",
+        category: "single",
+        badge: "Vibrant Color",
+        origin: "Guntur, Andhra Pradesh",
+        color: "#c02719",
+        colorDark: "#681109",
+        pouchBg: "#2c110f",
+        shortDesc: "Sun-dried whole pods milled with natural seeds for clean crimson luster and lingering, bright heat.",
+        prices: { "100g": 125, "200g": 235, "500g": 545 },
+        flavors: { Aroma: 76, Heat: 88, Earthiness: 54, Warmth: 90 },
+        pairings: "Curries, roasted potatoes, pickles, and smoky paneer tikkas."
+      },
+      {
+        id: "coriander",
+        title: "Ramganj Coriander Powder",
+        hindi: "Dhaniya • Citrus Lift",
+        category: "single",
+        badge: "Fresh Crop",
+        origin: "Ramganj Mandi, Rajasthan",
+        color: "#9a823f",
+        colorDark: "#53441c",
+        pouchBg: "#222114",
+        shortDesc: "Plump green-gold coriander seeds ground cool to lock in subtle lemon peel aroma and mellow body.",
+        prices: { "100g": 99, "200g": 185, "500g": 425 },
+        flavors: { Aroma: 90, Heat: 12, Earthiness: 76, Warmth: 58 },
+        pairings: "Chole, rajma, dry aloo gobhi, and rich gravy bases."
+      },
+      {
+        id: "garam-masala",
+        title: "Idukki Garam Masala",
+        hindi: "Royal Finishing Blend",
+        category: "blend",
+        badge: "Signature Blend",
+        origin: "Idukki Hills, Kerala",
+        color: "#7f4824",
+        colorDark: "#40210e",
+        pouchBg: "#251710",
+        shortDesc: "Whole green cardamom, mace, clove, cinnamon bark, and Malabar pepper slowly toasted before milling.",
+        prices: { "100g": 189, "200g": 359, "500g": 825 },
+        flavors: { Aroma: 97, Heat: 56, Earthiness: 72, Warmth: 96 },
+        pairings: "A pinch stirred off-heat into dal makhani, biryani, or paneer."
+      },
+      {
+        id: "cumin",
+        title: "Unjha Cumin Powder",
+        hindi: "Jeera • Nutty & Roasted",
+        category: "single",
+        badge: "Aromatic Core",
+        origin: "Unjha, Gujarat",
+        color: "#a87932",
+        colorDark: "#593e15",
+        pouchBg: "#261d10",
+        shortDesc: "Bold, oil-rich cumin seeds gently cleaned and stone-ground for unmistakable savory warmth.",
+        prices: { "100g": 149, "200g": 279, "500g": 649 },
+        flavors: { Aroma: 92, Heat: 34, Earthiness: 89, Warmth: 85 },
+        pairings: "Raitas, chaas, jeera aloo, chaats, and lentil soups."
+      },
+      {
+        id: "discovery-trio",
+        title: "The Discovery Trio",
+        hindi: "Haldi • Mirch • Dhaniya",
+        category: "combo",
+        badge: "Starter Set",
+        origin: "Multi-Region Curated",
+        color: "#c9a24b",
+        colorDark: "#795918",
+        pouchBg: "#231a12",
+        shortDesc: "Three foundational single-origin pouches designed to upgrade your everyday masala dabba in one pour.",
+        prices: { "3 × 100g": 319, "3 × 200g": 599 },
+        flavors: { Aroma: 88, Heat: 60, Earthiness: 86, Warmth: 82 },
+        pairings: "Complete everyday Indian cooking base; saves vs individual packs.",
+        comboType: "trio"
+      },
+      {
+        id: "royal-box",
+        title: "Royal 5-Spice Collector Box",
+        hindi: "Complete Heritage Dabba Refill",
+        category: "combo",
+        badge: "Best Value",
+        origin: "5 Indian Harvest Belts",
+        color: "#c9a24b",
+        colorDark: "#6a4c12",
+        pouchBg: "#1e1610",
+        shortDesc: "All five Perihome signature spices inside a presentation collector box — ideal for new kitchens or gifting.",
+        prices: { "5 × 100g": 629, "5 × 200g": 1189 },
+        flavors: { Aroma: 95, Heat: 68, Earthiness: 88, Warmth: 94 },
+        pairings: "Everything needed for North & South Indian home kitchens.",
+        comboType: "box"
+      }
+    ];
+
+    const ORIGINS = [
+      {
+        id: "erode",
+        label: "Erode • Turmeric",
+        region: "Erode, Tamil Nadu",
+        spice: "Haldi (Turmeric Powder)",
+        productId: "turmeric",
+        x: 176, y: 382,
+        harvest: "Jan – Mar",
+        aroma: "Warm resinous citrus & earthy wood",
+        grind: "Ultra-fine cold mill",
+        story: "Known as India's Turmeric Belt, Erode yields deeply pigmented rhizomes cured naturally under southern sun before gentle milling."
+      },
+      {
+        id: "guntur",
+        label: "Guntur • Chilli",
+        region: "Guntur, Andhra Pradesh",
+        spice: "Lal Mirch (Red Chilli Powder)",
+        productId: "red-chilli",
+        x: 205, y: 314,
+        harvest: "Feb – Apr",
+        aroma: "Bright sun-dried berry & clean fire",
+        grind: "Color-preserved medium fine",
+        story: "Red volcanic-influenced plains produce vibrant crimson chillies balancing visual richness with crisp, unblunted heat."
+      },
+      {
+        id: "ramganj",
+        label: "Ramganj • Coriander",
+        region: "Ramganj Mandi, Rajasthan",
+        spice: "Dhaniya (Coriander Powder)",
+        productId: "coriander",
+        x: 146, y: 194,
+        harvest: "Mar – May",
+        aroma: "Sweet lemon zest & toasted hay",
+        grind: "Cool aromatic coarse-fine",
+        story: "Dry winter nights around Hadoti preserve thin-skinned green seeds rich in linalool essential oil for unmistakably fresh dals."
+      },
+      {
+        id: "idukki",
+        label: "Idukki • Garam Blend",
+        region: "Idukki Hills, Kerala",
+        spice: "Royal Garam Masala",
+        productId: "garam-masala",
+        x: 162, y: 408,
+        harvest: "Oct – Jan",
+        aroma: "Cardamom bloom, clove & sweet bark",
+        grind: "Slow-toasted finishing grind",
+        story: "Mist-covered Western Ghats estates anchor our signature blend with aromatic Malabar pepper and emerald cardamom pods."
+      },
+      {
+        id: "unjha",
+        label: "Unjha • Cumin",
+        region: "Unjha, Gujarat",
+        spice: "Jeera (Cumin Powder)",
+        productId: "cumin",
+        x: 96, y: 214,
+        harvest: "Feb – Apr",
+        aroma: "Savory toasted nut & herbal warmth",
+        grind: "Oil-retained stone grind",
+        story: "Unjha's semi-arid mineral soil produces compact, oil-dense cumin seeds prized across India for deep tempering perfume."
+      }
+    ];
+
+    const PAIRINGS = [
+      {
+        id: "dal-tadka",
+        title: "Smoky Dal Tadka",
+        subtitle: "20 min • Weeknight Comfort",
+        accent: "#d9920d",
+        bowlAccent: "#a87932",
+        desc: "Silky yellow lentils finished with sizzling ghee, Unjha cumin bloom, Erode haldi warmth, and a crisp pinch of Guntur chilli.",
+        productIds: ["turmeric", "cumin", "red-chilli"],
+        steps: [
+          "Pressure-cook rinsed toor dal with 1/2 tsp Perihome Erode Turmeric and salt.",
+          "Heat pure ghee; bloom whole cumin, sliced garlic, and 1/3 tsp Unjha Cumin Powder.",
+          "Lower flame, swirl in 1/2 tsp Guntur Red Chilli Powder for 4 seconds, and pour hot over the dal."
+        ]
+      },
+      {
+        id: "paneer-masala",
+        title: "Velvet Paneer Masala",
+        subtitle: "30 min • Weekend Classic",
+        accent: "#c02719",
+        bowlAccent: "#7f4824",
+        desc: "Slow-reduced tomato-onion gravy rounded by Ramganj coriander citrus and elevated off-heat with Idukki Garam Masala.",
+        productIds: ["coriander", "red-chilli", "garam-masala"],
+        steps: [
+          "Caramelize finely chopped onions and ginger-garlic paste until golden.",
+          "Add 1.5 tsp Ramganj Coriander Powder and 1 tsp Guntur Red Chilli Powder before adding ripe tomatoes.",
+          "Simmer paneer gently, turn off heat, and scatter 1/2 tsp Idukki Garam Masala covered for 3 minutes."
+        ]
+      },
+      {
+        id: "jeera-aloo",
+        title: "Crisp Jeera Aloo",
+        subtitle: "15 min • Tiffin Favorite",
+        accent: "#9a823f",
+        bowlAccent: "#d9920d",
+        desc: "Golden baby potatoes coated in roasted Unjha cumin, coriander body, and delicate turmeric crust.",
+        productIds: ["cumin", "coriander", "turmeric"],
+        steps: [
+          "Par-boil waxy potatoes and let steam completely dry for crisp edges.",
+          "Sauté in mustard oil or ghee with Erode Turmeric and Ramganj Coriander Powder.",
+          "Finish with a generous dusting of Unjha Cumin Powder and fresh coriander leaves."
+        ]
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: "Why does Perihome use low-heat small-batch milling?",
+        a: "High-speed commercial mills heat spices up, flashing off volatile essential oils that carry real aroma and flavor. Cool, small-batch grinding keeps each pouch vibrant."
+      },
+      {
+        q: "How should I store my spices after opening?",
+        a: "Reseal the zip-lock pouch tightly after each use or decant into an airtight dry steel masala dabba away from direct stove steam and sunlight."
+      },
+      {
+        q: "What are shipping charges and delivery timelines?",
+        a: "Orders of ₹499 or more qualify for complimentary shipping across India. Orders under ₹499 carry a flat ₹59 delivery charge in this storefront demo."
+      },
+      {
+        q: "When will Perihome Dry Fruits launch?",
+        a: "Mamra almonds, Kashmiri walnuts, and pistachios are our upcoming Reserve line. Leave your email in the Notify Me section for early-access launch pricing."
+      },
+      {
+        q: "Do you handle corporate gifting or bulk orders?",
+        a: "Yes — the Royal 5-Spice Collector Box can be customized for festive hampers and bulk pantry orders through Indicflow Solutions LLP in Faridabad."
+      }
+    ];
+
+    const THEME_CSS_MAP = {
+      obsidian: {
+        name: "Heritage Obsidian",
+        css: `:root {\n  --bg: #120e0b;\n  --bg-elev: #1b1511;\n  --bg-card: #201813;\n  --text: #f5efe3;\n  --text-muted: #c2b4a0;\n  --primary: #c9a24b;\n  --accent: #d96b27;\n}`
+      },
+      saffron: {
+        name: "Royal Saffron Ivory",
+        css: `:root {\n  --bg: #faf4e8;\n  --bg-elev: #f3ead8;\n  --bg-card: #fffcf5;\n  --text: #2a1810;\n  --text-muted: #624636;\n  --primary: #9e4716;\n  --accent: #b8860b;\n}`
+      },
+      emerald: {
+        name: "Malabar Botanical",
+        css: `:root {\n  --bg: #0c1f17;\n  --bg-elev: #122b20;\n  --bg-card: #163327;\n  --text: #f1efe4;\n  --text-muted: #b8cbbd;\n  --primary: #d8be7d;\n  --accent: #ce8238;\n}`
+      },
+      terracotta: {
+        name: "Terracotta Bazaar",
+        css: `:root {\n  --bg: #f4e8dc;\n  --bg-elev: #ebdacb;\n  --bg-card: #fbf5ee;\n  --text: #26140d;\n  --text-muted: #654032;\n  --primary: #9c3e20;\n  --accent: #a67827;\n}`
+      }
+    };
+
+    /* ================================================================
+       SVG GENERATORS (BRAND CREST, 3D FOIL POUCHES, TRIO & BOX)
+    ================================================================ */
+    function renderCrestSVG(size = 38) {
+      return `
+        <svg width="${size}" height="${size}" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 42V20C8 11.163 15.163 4 24 4C32.837 4 40 11.163 40 20V42H8Z" fill="var(--bg-elev)" stroke="var(--primary)" stroke-width="1.8"/>
+          <path d="M12 38V20.5C12 13.873 17.373 8.5 24 8.5C30.627 8.5 36 13.873 36 20.5V38" stroke="var(--primary)" stroke-width="0.9" stroke-opacity="0.55"/>
+          <text x="24" y="31" text-anchor="middle" fill="var(--primary)" font-family="Cormorant Garamond, Georgia, serif" font-size="22" font-weight="700">P</text>
+          <circle cx="24" cy="12" r="1.7" fill="var(--primary)"/>
+        </svg>`;
+    }
+
+    function renderPouchSVG(product, weightLabel, height = 210) {
+      const uid = product.id + "-" + weightLabel.replace(/\W/g, "");
+      if (product.comboType === "trio") {
+        return `
+          <svg viewBox="0 0 240 200" height="${height}" aria-label="${product.title}">
+            <ellipse cx="120" cy="180" rx="92" ry="12" fill="rgba(0,0,0,0.34)"/>
+            ${miniPouch(34, 48, "#2c110f", "#c02719", "MIRCH", "100g")}
+            ${miniPouch(138, 48, "#222114", "#9a823f", "DHANIYA", "100g")}
+            ${miniPouch(86, 30, "#2b200c", "#d9920d", "HALDI", "100g", true)}
+          </svg>`;
+      }
+      if (product.comboType === "box") {
+        return `
+          <svg viewBox="0 0 250 205" height="${height}" aria-label="${product.title}">
+            <ellipse cx="125" cy="184" rx="104" ry="13" fill="rgba(0,0,0,0.38)"/>
+            <!-- Luxury Open Collector Box -->
+            <path d="M22 86 L46 42 L204 42 L228 86 Z" fill="#18120d" stroke="#c9a24b" stroke-width="1.6"/>
+            <path d="M22 86 H228 V172 C228 178 223 182 217 182 H33 C27 182 22 178 22 172 Z" fill="#231912" stroke="#c9a24b" stroke-width="1.8"/>
+            <!-- 5 Spice Jars/Pouches inside -->
+            <g transform="translate(38,54)">
+              <rect x="0" y="14" width="28" height="44" rx="4" fill="#d9920d"/><rect x="36" y="8" width="28" height="50" rx="4" fill="#c02719"/>
+              <rect x="72" y="4" width="30" height="54" rx="4" fill="#7f4824"/><rect x="110" y="8" width="28" height="50" rx="4" fill="#9a823f"/>
+              <rect x="146" y="14" width="28" height="44" rx="4" fill="#a87932"/>
+            </g>
+            <!-- Gold Crest Flap -->
+            <path d="M22 108 H228" stroke="#c9a24b" stroke-opacity="0.45"/>
+            <rect x="78" y="122" width="94" height="42" rx="6" fill="#140f0b" stroke="#c9a24b" stroke-width="1.2"/>
+            <text x="125" y="141" text-anchor="middle" fill="#e6cf98" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="700" letter-spacing="1.4">PERIHOME</text>
+            <text x="125" y="155" text-anchor="middle" fill="#c9a24b" font-family="DM Sans, sans-serif" font-size="7.2" font-weight="700" letter-spacing="1.6">${weightLabel.toUpperCase()} BOX</text>
+          </svg>`;
+      }
+      return `
+        <svg viewBox="0 0 180 230" height="${height}" aria-label="${product.title} ${weightLabel}">
+          <defs>
+            <linearGradient id="pg-${uid}" x1="0" y1="0" x2="1" y2="0.15">
+              <stop offset="0%" stop-color="${product.pouchBg}"/>
+              <stop offset="30%" stop-color="#3a2c22"/>
+              <stop offset="52%" stop-color="${product.pouchBg}"/>
+              <stop offset="100%" stop-color="#0f0b08"/>
+            </linearGradient>
+            <linearGradient id="sp-${uid}" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="${product.color}"/>
+              <stop offset="100%" stop-color="${product.colorDark}"/>
+            </linearGradient>
+            <linearGradient id="sh-${uid}" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+              <stop offset="40%" stop-color="#ffffff" stop-opacity="0.02"/>
+              <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="90" cy="216" rx="60" ry="9" fill="rgba(0,0,0,0.38)"/>
+          <!-- Stand-Up Pouch Body -->
+          <path d="M36 22 H144 L152 198 C152 208 134 214 90 214 C46 214 28 208 28 198 Z"
+                fill="url(#pg-${uid})" stroke="#c9a24b" stroke-width="1.4" stroke-opacity="0.72"/>
+          <!-- Tear Notch & Zipper Seal -->
+          <line x1="35" y1="42" x2="145" y2="42" stroke="#c9a24b" stroke-opacity="0.5" stroke-dasharray="3 2"/>
+          <path d="M35 34 L41 37 L35 40 Z" fill="#0d0a08"/>
+          <!-- Diagonal Foil Sheen -->
+          <path d="M40 22 H92 L58 210 H34 Z" fill="url(#sh-${uid})"/>
+          <!-- Inner Label Arch -->
+          <path d="M48 168 V88 C48 68 67 54 90 54 C113 54 132 68 132 88 V168 Z"
+                fill="#140f0b" stroke="#c9a24b" stroke-width="1.1" stroke-opacity="0.82"/>
+          <text x="90" y="76" text-anchor="middle" fill="#e6cf98" font-family="Cormorant Garamond, Georgia, serif" font-size="11.5" font-weight="700" letter-spacing="1.6">PERIHOME</text>
+          <line x1="66" y1="82" x2="114" y2="82" stroke="#c9a24b" stroke-opacity="0.55" stroke-width="0.7"/>
+          <text x="90" y="99" text-anchor="middle" fill="#f5efe3" font-family="DM Sans, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.1">${product.id.replace("-", " ").toUpperCase()}</text>
+          <!-- Spice Color Window -->
+          <ellipse cx="90" cy="128" rx="28" ry="18" fill="url(#sp-${uid})" stroke="#c9a24b" stroke-width="1"/>
+          <ellipse cx="83" cy="122" rx="10" ry="5" fill="#ffffff" opacity="0.22"/>
+          <!-- Live Weight Badge -->
+          <rect x="66" y="176" width="48" height="20" rx="10" fill="url(#sp-${uid})" stroke="#e6cf98" stroke-width="0.8"/>
+          <text x="90" y="189" text-anchor="middle" fill="#fffaf0" font-family="DM Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="0.5">${weightLabel}</text>
+          <text x="90" y="160" text-anchor="middle" fill="#c2b4a0" font-family="DM Sans, sans-serif" font-size="6.4" letter-spacing="1">${product.origin.split(",")[0].toUpperCase()}</text>
+        </svg>`;
+    }
+
+    function miniPouch(x, y, bg, color, label, wt, front = false) {
+      const h = front ? 132 : 112;
+      const w = front ? 68 : 62;
+      return `
+        <g transform="translate(${x},${y})">
+          <rect width="${w}" height="${h}" rx="10" fill="${bg}" stroke="#c9a24b" stroke-width="${front ? 1.5 : 1.1}"/>
+          <line x1="6" y1="14" x2="${w - 6}" y2="14" stroke="#c9a24b" stroke-opacity="0.45" stroke-dasharray="2 2"/>
+          <circle cx="${w / 2}" cy="${h * 0.56}" r="${front ? 17 : 14}" fill="${color}" stroke="#e6cf98" stroke-width="0.9"/>
+          <text x="${w / 2}" y="${h * 0.28}" text-anchor="middle" fill="#e6cf98" font-family="DM Sans, sans-serif" font-size="6.8" font-weight="700" letter-spacing="1">${label}</text>
+          <text x="${w / 2}" y="${h - 14}" text-anchor="middle" fill="#f5efe3" font-family="DM Sans, sans-serif" font-size="7.5" font-weight="700">${wt}</text>
+        </g>`;
+    }
+
+    function renderBowlSVG(c1, c2) {
+      return `
+        <svg viewBox="0 0 180 120" width="160" aria-hidden="true">
+          <ellipse cx="90" cy="96" rx="64" ry="11" fill="rgba(0,0,0,0.28)"/>
+          <path d="M26 54 H154 C150 90 126 104 90 104 C54 104 30 90 26 54 Z" fill="#b88d3a" stroke="#e9cf8d" stroke-width="1.2"/>
+          <ellipse cx="90" cy="54" rx="64" ry="20" fill="${c1}" stroke="#e9cf8d" stroke-width="2"/>
+          <ellipse cx="82" cy="50" rx="28" ry="8" fill="#ffffff" opacity="0.16"/>
+          <circle cx="96" cy="56" r="10" fill="${c2}" opacity="0.9"/>
+          <circle cx="72" cy="59" r="5" fill="#f4e6b8" opacity="0.85"/>
+          <circle cx="110" cy="51" r="4.5" fill="#4f7c33" opacity="0.9"/>
+        </svg>`;
+    }
+
+    /* ================================================================
+       STATE & PERSISTENCE
+    ================================================================ */
+    let activeFilter = "all";
+    let activeOriginId = ORIGINS[0].id;
+    let selectedSizes = {};
+    let cart = [];
+    let appliedCoupon = null;
+
+    PRODUCTS.forEach(p => { selectedSizes[p.id] = Object.keys(p.prices)[0]; });
+
+    try {
+      const savedCart = JSON.parse(localStorage.getItem("perihome_cart") || "[]");
+      if (Array.isArray(savedCart)) cart = savedCart;
+    } catch (_) { cart = []; }
+
+    function saveCart() {
+      localStorage.setItem("perihome_cart", JSON.stringify(cart));
+    }
+
+    /* ================================================================
+       THEME ENGINE
+    ================================================================ */
+    function applyTheme(themeKey, notify = false) {
+      if (!THEME_CSS_MAP[themeKey]) themeKey = "obsidian";
+      document.documentElement.setAttribute("data-theme", themeKey);
+      localStorage.setItem("perihome_theme", themeKey);
+      document.getElementById("activeThemeName").textContent = THEME_CSS_MAP[themeKey].name;
+      document.querySelectorAll("[data-set-theme]").forEach(el => {
+        el.classList.toggle("active", el.getAttribute("data-set-theme") === themeKey);
+      });
+      if (notify) showToast(`Theme switched to ${THEME_CSS_MAP[themeKey].name}`);
+    }
+
+    document.querySelectorAll("[data-set-theme]").forEach(btn => {
+      btn.addEventListener("click", () => applyTheme(btn.getAttribute("data-set-theme"), true));
+    });
+
+    document.getElementById("copyThemeCssBtn").addEventListener("click", async () => {
+      const key = document.documentElement.getAttribute("data-theme") || "obsidian";
+      const snippet = `/* Perihome Theme: ${THEME_CSS_MAP[key].name} */\n${THEME_CSS_MAP[key].css}`;
+      try {
+        await navigator.clipboard.writeText(snippet);
+        showToast(`${THEME_CSS_MAP[key].name} CSS copied!`);
+      } catch (_) {
+        const ta = document.createElement("textarea");
+        ta.value = snippet;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(`${THEME_CSS_MAP[key].name} CSS copied!`);
+      }
+    });
+
+    /* ================================================================
+       RENDER CATALOG
+    ================================================================ */
+    function renderProducts() {
+      const grid = document.getElementById("productGrid");
+      const list = activeFilter === "all" ? PRODUCTS : PRODUCTS.filter(p => p.category === activeFilter);
+      grid.innerHTML = list.map(p => {
+        const size = selectedSizes[p.id];
+        const price = p.prices[size];
+        const sizeButtons = Object.keys(p.prices).map(sz =>
+          `<button class="size-btn ${sz === size ? "active" : ""}" data-size-pid="${p.id}" data-size="${sz}">${sz}</button>`
+        ).join("");
+        return `
+          <article class="product-card">
+            <div class="product-visual" data-qv="${p.id}">
+              <span class="product-badge">${p.badge}</span>
+              ${renderPouchSVG(p, size, 210)}
+              <span class="quick-view-chip">Quick View</span>
+            </div>
+            <div class="product-body">
+              <div class="product-origin">${p.origin}</div>
+              <h3>${p.title}</h3>
+              <div class="product-hindi">${p.hindi}</div>
+              <p class="product-desc">${p.shortDesc}</p>
+              <div class="size-row">${sizeButtons}</div>
+              <div class="product-footer">
+                <div class="price-block">
+                  <strong>₹${price}</strong>
+                  <span>${size} pack • incl. taxes</span>
+                </div>
+                <button class="btn btn-primary btn-sm" data-add="${p.id}">Add to Bag</button>
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+
+      grid.querySelectorAll("[data-size-pid]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          selectedSizes[btn.dataset.sizePid] = btn.dataset.size;
+          renderProducts();
+        });
+      });
+      grid.querySelectorAll("[data-add]").forEach(btn => {
+        btn.addEventListener("click", () => addToCart(btn.dataset.add, selectedSizes[btn.dataset.add]));
+      });
+      grid.querySelectorAll("[data-qv]").forEach(el => {
+        el.addEventListener("click", () => openQuickView(el.dataset.qv));
+      });
+    }
+
+    document.querySelectorAll(".filter-pill").forEach(pill => {
+      pill.addEventListener("click", () => {
+        activeFilter = pill.dataset.filter;
+        document.querySelectorAll(".filter-pill").forEach(p => p.classList.toggle("active", p === pill));
+        renderProducts();
+      });
+    });
+
+    /* ================================================================
+       INDIA ORIGIN MAP
+    ================================================================ */
+    function renderOriginMap() {
+      const pinsG = document.getElementById("mapPins");
+      const routesG = document.getElementById("mapRoutes");
+      const selector = document.getElementById("originSelector");
+      const detail = document.getElementById("originDetailBody");
+
+      routesG.innerHTML = ORIGINS.map(o =>
+        `<path d="M ${o.x} ${o.y} Q ${(o.x + 174) / 2} ${(o.y + 126) / 2 - 22} 174 126" opacity="${o.id === activeOriginId ? 0.95 : 0.28}" stroke-width="${o.id === activeOriginId ? 2 : 1.1}"/>`
+      ).join("");
+
+      pinsG.innerHTML = ORIGINS.map(o => {
+        const isActive = o.id === activeOriginId;
+        return `
+          <g class="map-pin ${isActive ? "active" : ""}" data-origin="${o.id}" transform="translate(${o.x},${o.y})">
+            <circle class="pulse" r="10" fill="var(--primary)" opacity="${isActive ? 0.55 : 0.25}"/>
+            <circle class="core" r="${isActive ? 8 : 6}" fill="var(--primary)" stroke="var(--bg)" stroke-width="2"/>
+            <text x="12" y="4" fill="var(--text)" font-family="DM Sans, sans-serif" font-size="${isActive ? 10 : 8.5}" font-weight="${isActive ? 700 : 500}">${o.region.split(",")[0]}</text>
+          </g>`;
+      }).join("");
+
+      selector.innerHTML = ORIGINS.map(o =>
+        `<button class="origin-chip ${o.id === activeOriginId ? "active" : ""}" data-origin="${o.id}">${o.label}</button>`
+      ).join("");
+
+      const active = ORIGINS.find(o => o.id === activeOriginId);
+      const prod = PRODUCTS.find(p => p.id === active.productId);
+      detail.innerHTML = `
+        <span class="eyebrow" style="margin-bottom:0.5rem;">Origin Spotlight</span>
+        <h3>${active.region}</h3>
+        <p style="color:var(--primary); font-weight:600; font-size:0.9rem; margin-bottom:0.9rem;">${active.spice}</p>
+        <p style="color:var(--text-muted); font-size:0.95rem;">${active.story}</p>
+        <div class="origin-meta">
+          <div class="origin-stat"><small>Harvest Window</small><strong>${active.harvest}</strong></div>
+          <div class="origin-stat"><small>Grind Profile</small><strong>${active.grind}</strong></div>
+          <div class="origin-stat" style="grid-column:1 / -1;"><small>Tasting Aroma</small><strong>${active.aroma}</strong></div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
+          <button class="btn btn-primary btn-sm" id="originAddBtn">Add 100g Pouch (₹${prod.prices["100g"]})</button>
+          <button class="btn btn-outline btn-sm" id="originQvBtn">Inspect Tasting Notes</button>
+        </div>
+      `;
+
+      document.querySelectorAll("[data-origin]").forEach(el => {
+        el.addEventListener("click", () => {
+          activeOriginId = el.dataset.origin;
+          renderOriginMap();
+        });
+      });
+      document.getElementById("originAddBtn").addEventListener("click", () => addToCart(prod.id, "100g"));
+      document.getElementById("originQvBtn").addEventListener("click", () => openQuickView(prod.id));
+    }
+
+    /* ================================================================
+       PAIRINGS & FAQ
+    ================================================================ */
+    function renderPairings() {
+      document.getElementById("pairingGrid").innerHTML = PAIRINGS.map(rec => `
+        <article class="pairing-card">
+          <div class="pairing-art">${renderBowlSVG(rec.accent, rec.bowlAccent)}</div>
+          <div class="pairing-body">
+            <span style="font-size:0.72rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--primary); font-weight:700;">${rec.subtitle}</span>
+            <h3>${rec.title}</h3>
+            <p>${rec.desc}</p>
+            <button class="btn btn-outline btn-sm" data-recipe="${rec.id}" style="align-self:flex-start;">View Recipe &amp; Pairings</button>
+          </div>
+        </article>
+      `).join("");
+
+      document.querySelectorAll("[data-recipe]").forEach(btn => {
+        btn.addEventListener("click", () => openRecipeModal(btn.dataset.recipe));
+      });
+    }
+
+    function renderFaqs() {
+      document.getElementById("faqList").innerHTML = FAQS.map((f, i) => `
+        <div class="faq-item ${i === 0 ? "open" : ""}">
+          <button class="faq-q"><span>${f.q}</span><span class="plus">+</span></button>
+          <div class="faq-a" style="${i === 0 ? "max-height:180px;" : ""}"><p>${f.a}</p></div>
+        </div>
+      `).join("");
+
+      document.querySelectorAll(".faq-q").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const item = btn.parentElement;
+          const isOpen = item.classList.contains("open");
+          document.querySelectorAll(".faq-item").forEach(el => {
+            el.classList.remove("open");
+            el.querySelector(".faq-a").style.maxHeight = null;
+          });
+          if (!isOpen) {
+            item.classList.add("open");
+            const panel = item.querySelector(".faq-a");
+            panel.style.maxHeight = panel.scrollHeight + "px";
+          }
+        });
+      });
+    }
+
+    /* ================================================================
+       CART ENGINE
+    ================================================================ */
+    function addToCart(productId, size) {
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      const key = `${productId}__${size}`;
+      const existing = cart.find(i => i.key === key);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ key, productId, size, qty: 1 });
+      }
+      saveCart();
+      renderCart();
+      openCart();
+      showToast(`Added ${prod.title} (${size})`);
+    }
+
+    function updateQty(key, delta) {
+      const idx = cart.findIndex(i => i.key === key);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveCart();
+      renderCart();
+    }
+
+    function computeTotals() {
+      const subtotal = cart.reduce((sum, item) => {
+        const prod = PRODUCTS.find(p => p.id === item.productId);
+        return sum + (prod ? prod.prices[item.size] * item.qty : 0);
+      }, 0);
+      const discount = appliedCoupon ? Math.round(subtotal * (appliedCoupon.pct / 100)) : 0;
+      const afterDiscount = Math.max(0, subtotal - discount);
+      const shipping = subtotal === 0 || afterDiscount >= STORE_CONFIG.freeShippingThreshold ? 0 : STORE_CONFIG.shippingFee;
+      return { subtotal, discount, shipping, total: afterDiscount + shipping, afterDiscount };
+    }
+
+    function renderCart() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      document.getElementById("cartCount").textContent = count;
+
+      const wrap = document.getElementById("cartItems");
+      if (cart.length === 0) {
+        wrap.innerHTML = `<div class="cart-empty"><p style="font-size:1.05rem; margin-bottom:0.4rem;">Your spice bag is empty.</p><small>Add any single-origin pouch or collector box to begin.</small></div>`;
+      } else {
+        wrap.innerHTML = cart.map(item => {
+          const prod = PRODUCTS.find(p => p.id === item.productId);
+          if (!prod) return "";
+          const unit = prod.prices[item.size];
+          return `
+            <div class="cart-item">
+              <div class="cart-thumb">${renderPouchSVG(prod, item.size, 62)}</div>
+              <div>
+                <h4>${prod.title}</h4>
+                <small>${item.size} • ₹${unit} each</small>
+                <div class="qty-row">
+                  <button data-qty="${item.key}" data-delta="-1" aria-label="Decrease quantity">&minus;</button>
+                  <span>${item.qty}</span>
+                  <button data-qty="${item.key}" data-delta="1" aria-label="Increase quantity">+</button>
+                </div>
+              </div>
+              <div style="text-align:right;">
+                <strong style="font-size:0.95rem;">₹${unit * item.qty}</strong>
+                <button data-rm="${item.key}" style="display:block; margin-top:0.35rem; font-size:0.72rem; color:var(--text-dim); text-decoration:underline;">Remove</button>
+              </div>
+            </div>`;
+        }).join("");
+
+        wrap.querySelectorAll("[data-qty]").forEach(btn => {
+          btn.addEventListener("click", () => updateQty(btn.dataset.qty, Number(btn.dataset.delta)));
+        });
+        wrap.querySelectorAll("[data-rm]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            cart = cart.filter(i => i.key !== btn.dataset.rm);
+            saveCart();
+            renderCart();
+          });
+        });
+      }
+
+      const { subtotal, discount, shipping, total, afterDiscount } = computeTotals();
+      const threshold = STORE_CONFIG.freeShippingThreshold;
+      const pct = Math.min(100, (afterDiscount / threshold) * 100);
+      document.getElementById("shippingFill").style.width = pct + "%";
+      document.getElementById("shippingMsg").innerHTML = afterDiscount >= threshold
+        ? "Complimentary Pan-India shipping unlocked!"
+        : `Add <strong>₹${threshold - afterDiscount}</strong> more for complimentary shipping.`;
+
+      document.getElementById("subTotalVal").textContent = `₹${subtotal}`;
+      document.getElementById("discountRow").style.display = discount > 0 ? "flex" : "none";
+      document.getElementById("discountVal").textContent = `-₹${discount}`;
+      document.getElementById("shippingVal").textContent = shipping === 0 ? "Free" : `₹${shipping}`;
+      document.getElementById("grandTotalVal").textContent = `₹${total}`;
+      document.getElementById("checkoutBtn").disabled = cart.length === 0;
+      document.getElementById("checkoutBtn").style.opacity = cart.length === 0 ? "0.5" : "1";
+    }
+
+    document.getElementById("applyCouponBtn").addEventListener("click", () => {
+      const code = document.getElementById("couponInput").value.trim().toUpperCase();
+      const note = document.getElementById("couponNote");
+      if (STORE_CONFIG.coupons[code]) {
+        appliedCoupon = { code, ...STORE_CONFIG.coupons[code] };
+        note.textContent = `Applied ${code}: ${appliedCoupon.label}`;
+        showToast(`Coupon ${code} applied!`);
+      } else {
+        appliedCoupon = null;
+        note.textContent = code ? "Invalid code. Try PERIFIRST for 10% off." : "";
+      }
+      renderCart();
+    });
+
+    /* ================================================================
+       DRAWER & MODALS
+    ================================================================ */
+    const backdrop = document.getElementById("backdrop");
+    const cartDrawer = document.getElementById("cartDrawer");
+
+    function closeAllOverlays() {
+      cartDrawer.classList.remove("open");
+      backdrop.classList.remove("open");
+      document.querySelectorAll(".modal").forEach(m => {
+        m.classList.remove("open");
+        m.setAttribute("aria-hidden", "true");
+      });
+    }
+
+    function openCart() {
+      closeAllOverlays();
+      backdrop.classList.add("open");
+      cartDrawer.classList.add("open");
+    }
+
+    function openModal(id) {
+      closeAllOverlays();
+      backdrop.classList.add("open");
+      const m = document.getElementById(id);
+      m.classList.add("open");
+      m.setAttribute("aria-hidden", "false");
+    }
+
+    document.getElementById("openCartBtn").addEventListener("click", openCart);
+    document.getElementById("closeCartBtn").addEventListener("click", closeAllOverlays);
+    backdrop.addEventListener("click", closeAllOverlays);
+    document.querySelectorAll("[data-close-modal]").forEach(btn => {
+      btn.addEventListener("click", closeAllOverlays);
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeAllOverlays(); });
+
+    function openQuickView(productId) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      let qvSize = selectedSizes[p.id];
+      const renderQv = () => {
+        const flavorHtml = Object.entries(p.flavors).map(([k, v]) => `
+          <div class="flavor-row">
+            <span>${k}</span>
+            <div class="flavor-track"><div class="flavor-fill" style="width:${v}%"></div></div>
+            <span style="text-align:right;">${v}%</span>
+          </div>`).join("");
+
+        document.getElementById("qvContent").innerHTML = `
+          <div class="qv-grid">
+            <div class="qv-art">${renderPouchSVG(p, qvSize, 250)}</div>
+            <div>
+              <div class="product-origin">${p.origin}</div>
+              <h2 style="font-size:2.1rem; margin-bottom:0.2rem;">${p.title}</h2>
+              <div class="product-hindi">${p.hindi}</div>
+              <p style="color:var(--text-muted); font-size:0.92rem;">${p.shortDesc}</p>
+              <div class="flavor-meters">${flavorHtml}</div>
+              <p style="font-size:0.83rem; color:var(--text-dim); margin-bottom:1rem;"><strong>Best for:</strong> ${p.pairings}</p>
+              <div class="size-row">
+                ${Object.keys(p.prices).map(sz => `<button class="size-btn ${sz === qvSize ? "active" : ""}" data-qv-sz="${sz}">${sz} — ₹${p.prices[sz]}</button>`).join("")}
+              </div>
+              <button class="btn btn-primary" id="qvAddBtn" style="width:100%;">Add ${qvSize} to Bag — ₹${p.prices[qvSize]}</button>
+            </div>
+          </div>`;
+        document.querySelectorAll("[data-qv-sz]").forEach(btn => {
+          btn.addEventListener("click", () => { qvSize = btn.dataset.qvSz; renderQv(); });
+        });
+        document.getElementById("qvAddBtn").addEventListener("click", () => {
+          selectedSizes[p.id] = qvSize;
+          renderProducts();
+          addToCart(p.id, qvSize);
+        });
+      };
+      renderQv();
+      openModal("quickViewModal");
+    }
+
+    function openRecipeModal(recipeId) {
+      const rec = PAIRINGS.find(r => r.id === recipeId);
+      if (!rec) return;
+      const pairedProds = rec.productIds.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
+      const bundleSum = pairedProds.reduce((s, p) => s + p.prices["100g"], 0);
+      document.getElementById("recipeContent").innerHTML = `
+        <span class="eyebrow" style="margin-bottom:0.4rem;">Kitchen Pairing</span>
+        <h2 style="font-size:2.2rem; margin-bottom:0.35rem;">${rec.title}</h2>
+        <p style="color:var(--text-muted); margin-bottom:1.3rem;">${rec.desc}</p>
+        <h4 style="color:var(--primary); font-size:1.1rem; margin-bottom:0.6rem;">Blooming Steps</h4>
+        <ol style="padding-left:1.25rem; color:var(--text-muted); font-size:0.92rem; display:grid; gap:0.5rem; margin-bottom:1.5rem;">
+          ${rec.steps.map(s => `<li>${s}</li>`).join("")}
+        </ol>
+        <div style="padding:1rem 1.2rem; border-radius:16px; background:var(--bg-elev); border:1px solid var(--border);">
+          <strong style="display:block; margin-bottom:0.45rem;">Paired Spices (100g each):</strong>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0.9rem;">${pairedProds.map(p => p.title).join(" • ")}</p>
+          <button class="btn btn-primary btn-sm" id="addPairingBundleBtn">Add All ${pairedProds.length} Spices — ₹${bundleSum}</button>
+        </div>`;
+      document.getElementById("addPairingBundleBtn").addEventListener("click", () => {
+        pairedProds.forEach(p => {
+          const key = `${p.id}__100g`;
+          const ex = cart.find(i => i.key === key);
+          if (ex) ex.qty += 1;
+          else cart.push({ key, productId: p.id, size: "100g", qty: 1 });
+        });
+        saveCart();
+        renderCart();
+        openCart();
+        showToast(`Added ${pairedProds.length} spices for ${rec.title}`);
+      });
+      openModal("recipeModal");
+    }
+
+    document.getElementById("checkoutBtn").addEventListener("click", () => {
+      if (cart.length === 0) return;
+      const { subtotal, discount, shipping, total } = computeTotals();
+      document.getElementById("checkoutContent").innerHTML = `
+        <h2 style="font-size:2rem; margin-bottom:0.2rem;">Demo Checkout</h2>
+        <p style="color:var(--text-muted); font-size:0.88rem;">Preview order flow for ${STORE_CONFIG.brandName} (${STORE_CONFIG.companyName}).</p>
+        <div class="demo-banner">Frontend preview only — no real payment is processed and no order is transmitted to a server.</div>
+        <form class="checkout-form" id="demoOrderForm">
+          <label>Full Name <input type="text" required placeholder="e.g. Aarav Sharma" /></label>
+          <label>City &amp; PIN <input type="text" required placeholder="e.g. Faridabad, 121002" /></label>
+          <label>Delivery Address <textarea rows="2" required placeholder="House / Street / Sector"></textarea></label>
+          <div style="padding:0.85rem 1rem; border-radius:12px; background:var(--bg-elev); border:1px solid var(--border); font-size:0.86rem;">
+            Subtotal: ₹${subtotal} ${discount ? `• Discount: -₹${discount}` : ""} • Shipping: ${shipping === 0 ? "Free" : "₹" + shipping}<br/>
+            <strong style="font-size:1.05rem; color:var(--primary);">Payable Total: ₹${total}</strong>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Place Demo Order</button>
+        </form>`;
+      document.getElementById("demoOrderForm").addEventListener("submit", e => {
+        e.preventDefault();
+        const ref = "PH-DEMO-" + Math.floor(100000 + Math.random() * 900000);
+        cart = [];
+        appliedCoupon = null;
+        document.getElementById("couponInput").value = "";
+        document.getElementById("couponNote").textContent = "";
+        saveCart();
+        renderCart();
+        document.getElementById("checkoutContent").innerHTML = `
+          <div style="text-align:center; padding:1.5rem 0.5rem;">
+            <div style="font-size:2.4rem; color:var(--primary); margin-bottom:0.5rem;">✓</div>
+            <h2 style="font-size:2.1rem; margin-bottom:0.5rem;">Demo Order Confirmed</h2>
+            <p style="color:var(--text-muted); margin-bottom:1rem;">Reference: <strong style="color:var(--primary);">${ref}</strong></p>
+            <p style="font-size:0.86rem; color:var(--text-dim); margin-bottom:1.5rem;">Connect this storefront to Shopify checkout to accept real UPI, card, and COD payments.</p>
+            <button class="btn btn-primary" data-close-done>Back to Storefront</button>
+          </div>`;
+        document.querySelector("[data-close-done]").addEventListener("click", closeAllOverlays);
+      });
+      openModal("checkoutModal");
+    });
+
+    /* ================================================================
+       NOTIFY ME, MOBILE NAV & TOAST
+    ================================================================ */
+    document.getElementById("notifyForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const email = document.getElementById("notifyEmail").value.trim();
+      if (!email) return;
+      localStorage.setItem("perihome_dryfruits_email", email);
+      document.getElementById("notifyMsg").textContent = `Saved ${email} locally — we'll prioritize your launch notice once connected to your backend.`;
+      document.getElementById("notifyEmail").value = "";
+      showToast("Added to Dry Fruits Reserve list!");
+    });
+
+    document.getElementById("mobileMenuBtn").addEventListener("click", () => {
+      document.getElementById("navLinks").classList.toggle("open");
+    });
+
+    document.querySelectorAll("#navLinks a").forEach(a => {
+      a.addEventListener("click", () => document.getElementById("navLinks").classList.remove("open"));
+    });
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    /* ================================================================
+       INIT
+    ================================================================ */
+    document.getElementById("headerLogo").innerHTML = renderCrestSVG(38);
+    document.getElementById("footerLogo").innerHTML = renderCrestSVG(36);
+    document.getElementById("fssaiLine").textContent = STORE_CONFIG.fssaiStatus;
+    document.getElementById("contactEmailLine").textContent = STORE_CONFIG.contactEmail;
+
+    applyTheme(localStorage.getItem("perihome_theme") || "obsidian", false);
+    renderProducts();
+    renderOriginMap();
+    renderPairings();
+    renderFaqs();
+    renderCart();
+  </script>
+</body>
+</html>
