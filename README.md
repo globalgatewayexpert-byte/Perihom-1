@@ -4,7 +4,7 @@ A responsive, single-file storefront built for **Perihom** (Indicflow Solutions 
 
 ## Features Included
 - **Perihom Botanical Identity**: A consistent warm ivory, terracotta, and leaf-green palette with responsive editorial storytelling.
-- **Brand Story Artwork**: The supplied Perihom identity image and the tagline “Perihom brings the flavour of the world closer to home.”
+- **Brand Story**: “Perihom brings the flavour of the world closer to home.”
 - **Spice-Farm Hero Gallery**: Three Unsplash farm-landscape photos with captions, automatic rotation, direct slide controls, pause/resume, and reduced-motion support.
 - **Bespoke Inline SVG Artwork**: Brand crest monogram, 3D-shaded stand-up pouches with live weight updates (`100g` / `200g` / `500g`), Discovery Trio, Royal 5-Spice Collector Box, interactive **India Spice Origin Map**, kitchen pairing bowls, and Dry Fruits Reserve apothecary jars.
 - **Interactive E-Commerce Demo**: Category filters, Quick View modals with flavor-profile meters, Recipe Pairing modal with one-click multi-spice add, persistent slide-over bag drawer, ₹499 free shipping progress bar, `PERIFIRST` (10% off) coupon support, FAQ accordion, and demo checkout confirmation.

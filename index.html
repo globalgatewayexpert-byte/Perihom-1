@@ -1660,10 +1660,12 @@
     }
 
     .story-inner {
-      display: grid;
-      grid-template-columns: 1fr 0.85fr;
-      gap: clamp(2rem, 8vw, 8rem);
-      align-items: end;
+      display: block;
+    }
+
+    .story-copy {
+      max-width: 760px;
+      margin-inline: auto;
     }
 
     .story-inner h2 {
@@ -1674,7 +1676,7 @@
     }
 
     .story-copy p {
-      max-width: 500px;
+      max-width: 760px;
       margin-bottom: 1.4rem;
       color: var(--text-muted);
       font-size: 1rem;
@@ -1687,28 +1689,6 @@
       font-size: clamp(1.45rem, 2.2vw, 2rem);
       font-style: italic;
       line-height: 1.25;
-    }
-
-    .story-art {
-      margin: 0;
-    }
-
-    .story-art img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: var(--shadow);
-    }
-
-    .story-art figcaption {
-      margin-top: 0.7rem;
-      color: var(--text-dim);
-      font-size: 0.68rem;
-      letter-spacing: 0.12em;
-      text-align: right;
-      text-transform: uppercase;
     }
 
     .text-link {
@@ -1764,10 +1744,6 @@
         min-height: 0;
       }
 
-      .story-inner {
-        grid-template-columns: 1fr 1fr;
-        gap: 2rem;
-      }
     }
 
     @media (max-width: 720px) {
@@ -1810,11 +1786,6 @@
 
       .hero-grid {
         gap: 2rem;
-      }
-
-      .story-inner {
-        grid-template-columns: 1fr;
-        gap: 1.2rem;
       }
 
       .story-inner h2 {
@@ -2155,10 +2126,6 @@
           <p>Inspired by the lively flavour spirit of peri-peri and the warmth of home cooking, Perihom brings distinctive seasoning to everyday meals. We’re starting with Indian whole and blended spices, with a pantry made for flavour, freshness, and the rituals that make a meal feel like home.</p>
           <a class="text-link" href="#origins">Get to know our origins <span aria-hidden="true">→</span></a>
         </div>
-        <figure class="story-art">
-          <img src="assets/perihom-brand-story.jpeg" alt="Perihom's brand story artwork, framed by Indian spices, with its flavour-of-the-world tagline." loading="lazy" />
-          <figcaption>Perihom · Brand story</figcaption>
-        </figure>
       </div>
     </section>
 
