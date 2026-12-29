@@ -1,6 +1,6 @@
-# Perihome — Luxury Spices Storefront
+# Perihom — Luxury Spices Storefront
 
-A responsive, single-file storefront prototype built for **Perihome** (Indicflow Solutions LLP, Faridabad, Haryana).
+A responsive, single-file storefront prototype built for **Perihom** (Indicflow Solutions LLP, Faridabad, Haryana).
 
 ## Features Included
 - **4 Live Switchable Themes**: Heritage Obsidian, Royal Saffron Ivory, Malabar Botanical, and Terracotta Bazaar (persisted in `localStorage`) with one-click **Copy Chosen Theme CSS**.
